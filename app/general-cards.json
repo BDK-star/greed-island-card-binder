@@ -1,0 +1,354 @@
+[
+  {
+    "number": "100",
+    "rank": "G",
+    "limit": "400",
+    "zh": {"name":"岛屿地图","effect":"起初只有岛屿的轮廓。随着玩家探索，走过的地方会自动标在地图上。"},
+    "ja": {"name":"島の地図","effect":"最初は島の輪郭だけ。歩いた場所が自動で地図に書き込まれていく。"},
+    "en": {"name":"Map of the Island","effect":"Starts with just the outline of the island and fills in as you explore."}
+  },
+  {
+    "number": "101",
+    "rank": "D",
+    "limit": "70",
+    "zh": {"name":"岛屿地图（详细版）","effect":"详细标出岛上的城镇和地标，拿到手就能查看全岛。"},
+    "ja": {"name":"島の地図（詳細版）","effect":"島の町や目印が最初から記された詳しい地図。"},
+    "en": {"name":"Map of the Island (Detailed)","effect":"A complete map with the island’s towns and landmarks already marked."}
+  },
+  {
+    "number": "102",
+    "rank": "SS",
+    "limit": "150",
+    "zh": {"name":"兑换券","effect":"当“大天使的气息”达到卡片化上限时可获得此券。名额空出后即可兑换。"},
+    "ja": {"name":"引き換え券","effect":"「大天使の息吹」がカード化限度枚数に達した時に手に入る。空きが出れば交換できる。"},
+    "en": {"name":"Voucher","effect":"Issued when Angel’s Breath reaches its card limit. Redeem it as soon as a copy becomes available."}
+  },
+  {
+    "number": "110",
+    "rank": "SS",
+    "limit": "1",
+    "zh": {"name":"统治者的邀请函","effect":"岛上统治者寄来的邀请函。内附城堡地图和入城所需的徽章。"},
+    "ja": {"name":"支配者からの招待","effect":"島の支配者から届いた招待状。城への地図と入城に必要な勲章が同封されている。"},
+    "en": {"name":"Ruler’s Invitation","effect":"An invitation from the island’s ruler, with a map and the badge required to enter the castle."}
+  },
+  {
+    "number": "163",
+    "rank": "F",
+    "limit": "150",
+    "zh": {"name":"生病的村民","effect":"住在深山村落里，患上了岛上的地方病。"},
+    "ja": {"name":"病気の村人","effect":"山奥の集落に住み、島の風土病にかかっている村人たち。"},
+    "en": {"name":"Sick Villagers","effect":"Residents of a mountain village who suffer from an illness endemic to the island."}
+  },
+  {
+    "number": "263",
+    "rank": "C",
+    "limit": "50",
+    "zh": {"name":"健康的村民","effect":"从岛上的地方病中康复，又恢复了活力的村民。"},
+    "ja": {"name":"元気な村人","effect":"島の風土病が治り、すっかり元気になった村人たち。"},
+    "en": {"name":"Healthy Villagers","effect":"The villagers have recovered from the island’s illness and are back on their feet."}
+  },
+  {
+    "number": "266",
+    "rank": "B",
+    "limit": "150",
+    "zh": {"name":"通行票","effect":"可从港口安全离开贪婪之岛一次。"},
+    "ja": {"name":"通行チケット","effect":"港からグリードアイランドの外へ出られる、1回限りのチケット。"},
+    "en": {"name":"Transport Ticket","effect":"A single-use ticket for safe passage off Greed Island."}
+  },
+  {
+    "number": "572",
+    "rank": "G",
+    "limit": "333",
+    "zh": {"name":"独眼巨人","effect":"体型巨大的独眼怪物，喜欢成群行动，会攻击闯入领地的生物。眼睛是弱点。"},
+    "ja": {"name":"一つ目巨人","effect":"群れで行動し、縄張りに入った生き物に襲いかかる巨大な怪物。弱点は目。"},
+    "en": {"name":"Giant Cyclops","effect":"These giants roam in groups and attack intruders. Their single eye is their weak spot."}
+  },
+  {
+    "number": "585",
+    "rank": "C",
+    "limit": "50",
+    "zh": {"name":"泡泡马","effect":"遇到危险时吐出红白两色的泡泡。白泡碰到气就会爆裂，红泡碰到没有气的物体才会爆裂。"},
+    "ja": {"name":"バブルホース","effect":"危険を感じると赤と白の泡を吐く。白い泡はオーラに、赤い泡はオーラのない物に触れると破裂する。"},
+    "en": {"name":"Bubble Horse","effect":"Blows bubbles when threatened. White bubbles burst on contact with aura, red ones on contact with things without aura."}
+  },
+  {
+    "number": "598",
+    "rank": "C",
+    "limit": "45",
+    "zh": {"name":"狼群首领","effect":"率领狼群袭击旅人。只要首领还没被打倒，手下的狼就会不断出现。"},
+    "ja": {"name":"群狼の長","effect":"旅人を襲う狼の群れを率いる。長を倒すまで手下の狼が何度でも現れる。"},
+    "en": {"name":"Chief of Wolf Pack","effect":"Leads raids on travelers. Its pack keeps coming back until the chief falls."}
+  },
+  {
+    "number": "607",
+    "rank": "H",
+    "limit": "∞",
+    "zh": {"name":"一万戒尼","effect":"岛上面额最大的货币。解除卡片化后会变成普通纸币，在岛上无法使用。"},
+    "ja": {"name":"10000ジェニー","effect":"島で最高額の通貨。カード化を解除すると普通の紙幣になり、島では使えない。"},
+    "en": {"name":"J10,000","effect":"The island’s highest denomination. Once turned into a banknote it can no longer be spent on the island."}
+  },
+  {
+    "number": "673",
+    "rank": "D",
+    "limit": "80",
+    "zh": {"name":"高速毛球","effect":"移动飞快的球形动物，硬度和橡皮球差不多。撞不伤人，接连撞在脸上却很恼人。"},
+    "ja": {"name":"マリモッチ","effect":"猛スピードで動く球状の動物。ゴムボールほどの硬さだが、何度も顔にぶつかると腹が立つ。"},
+    "en": {"name":"Hyper Puffball","effect":"A fast, round animal with the firmness of a rubber ball. Harmless, but annoying when it keeps bouncing off your face."}
+  },
+  {
+    "number": "697",
+    "rank": "E",
+    "limit": "100",
+    "zh": {"name":"黑斑蜥蜴","effect":"大得能吞下一头牛。背部有一颗一按就会让它昏倒的痣，藏在大小不一的斑点之间。"},
+    "ja": {"name":"メラニントカゲ","effect":"牛を丸のみできる大きさ。背中の斑点に隠れたほくろを押されると気絶する。"},
+    "en": {"name":"Melanin Lizard","effect":"Large enough to swallow a cow. Pressing a sensitive mole hidden among the spots on its back knocks it out."}
+  },
+  {
+    "number": "711",
+    "rank": "H",
+    "limit": "800",
+    "zh": {"name":"遥控鼠","effect":"用念操纵铠甲吸引敌人的注意，自己趁机逃走。"},
+    "ja": {"name":"リモコンラット","effect":"念で鎧を操って敵の目を引き、その隙に逃げるネズミ。"},
+    "en": {"name":"Radio Rat","effect":"Manipulates armor with Nen to distract enemies while it slips away."}
+  },
+  {
+    "number": "1217",
+    "rank": "F",
+    "limit": "185",
+    "zh": {"name":"加尔盖达鱼","effect":"岛上三大珍味之一，外表凶猛，肉质细嫩，烤炖皆宜。相传鱼卵能使人长寿。"},
+    "ja": {"name":"ガルガイダー","effect":"島の三大珍味の一つ。見た目に反して繊細な味で、焼いても煮てもおいしい。卵は長寿に効くといわれる。"},
+    "en": {"name":"Galgaida","effect":"One of the island’s three delicacies. Its delicate flesh is good grilled or stewed, and its eggs are said to prolong life."}
+  },
+  {
+    "number": "10388",
+    "rank": "F",
+    "limit": "120",
+    "zh": {"name":"守门人","effect":"负责看守住宅大门的人。"},
+    "ja": {"name":"門番","effect":"屋敷の門を守る人。"},
+    "en": {"name":"Gatekeeper","effect":"A guard who watches over the entrance to a residence."}
+  },
+  {
+    "number": "12322",
+    "rank": "H",
+    "limit": "∞",
+    "zh": {"name":"手电筒","effect":"可在暗处照明，使用时要留意电池余量。"},
+    "ja": {"name":"懐中電灯","effect":"暗い場所を照らす道具。電池切れに注意。"},
+    "en": {"name":"Flashlight","effect":"Lights the way in the dark. Keep an eye on the battery."}
+  },
+  {
+    "number": "12354",
+    "rank": "H",
+    "limit": "500",
+    "zh": {"name":"笔记本电脑","effect":"笔记本大小的便携终端，商店里也会用到。"},
+    "ja": {"name":"ノートパソコン","effect":"ノートほどの大きさの携帯端末。店でも使われている。"},
+    "en": {"name":"Laptop Computer","effect":"A notebook-sized terminal also used by shops."}
+  },
+  {
+    "number": "12458",
+    "rank": "H",
+    "limit": "500",
+    "zh": {"name":"秒表","effect":"体积小巧，能精确测量一段时间。"},
+    "ja": {"name":"ストップウォッチ","effect":"経過時間を正確に測れる小型の計器。"},
+    "en": {"name":"Stopwatch","effect":"A compact instrument for timing events precisely."}
+  },
+  {
+    "number": "13221",
+    "rank": "H",
+    "limit": "∞",
+    "zh": {"name":"铁锹","effect":"结实耐用，适合挖坑和铲土。"},
+    "ja": {"name":"シャベル","effect":"穴を掘ったり土をすくったりするための丈夫な道具。"},
+    "en": {"name":"Shovel","effect":"A sturdy tool for digging and moving soil."}
+  },
+  {
+    "number": "13332",
+    "rank": "H",
+    "limit": "∞",
+    "zh": {"name":"绳子","effect":"一根足够长的绳子，可用来捆绑或连接物品。"},
+    "ja": {"name":"ロープ","effect":"物を縛ったりつないだりするのに便利な長い縄。"},
+    "en": {"name":"Rope","effect":"A long cord for tying things together."}
+  },
+  {
+    "number": "13596",
+    "rank": "H",
+    "limit": "700",
+    "zh": {"name":"望远镜","effect":"能看清远处的景物，镜筒可以伸缩，方便携带。"},
+    "ja": {"name":"望遠鏡","effect":"遠くのものを見る道具。筒が伸び縮みするので持ち運びやすい。"},
+    "en": {"name":"Telescope","effect":"A collapsible tube for viewing distant objects, easy to carry when folded."}
+  },
+  {
+    "number": "13669",
+    "rank": "H",
+    "limit": "800",
+    "zh": {"name":"足球","effect":"轻巧耐用的比赛用球。"},
+    "ja": {"name":"サッカーボール","effect":"軽くて丈夫な試合用のボール。"},
+    "en": {"name":"Soccer Ball","effect":"A lightweight, durable ball for match play."}
+  },
+  {
+    "number": "14170",
+    "rank": "H",
+    "limit": "∞",
+    "zh": {"name":"汽油","effect":"装在玻璃瓶里的燃料，容易挥发和燃烧。"},
+    "ja": {"name":"ガソリン","effect":"ガラス瓶に入った燃料。揮発しやすく、火がつきやすい。"},
+    "en": {"name":"Gasoline","effect":"A glass vial of volatile, highly flammable fuel."}
+  },
+  {
+    "number": "15979",
+    "rank": "H",
+    "limit": "∞",
+    "zh": {"name":"罐子","effect":"容量很大，可用来储存水和食物。"},
+    "ja": {"name":"壺","effect":"水や食料を蓄えておける大きな壺。"},
+    "en": {"name":"Pot","effect":"A large vessel for storing food and water."}
+  },
+  {
+    "number": "15980",
+    "rank": "H",
+    "limit": "∞",
+    "zh": {"name":"褐色罐子","effect":"大号储物罐的褐色款，另有多种颜色。"},
+    "ja": {"name":"茶色の壺","effect":"大きな壺の茶色いタイプ。ほかの色もある。"},
+    "en": {"name":"Brown Pot","effect":"The brown version of a large pot made in several colors."}
+  },
+  {
+    "number": "16445",
+    "rank": "H",
+    "limit": "∞",
+    "zh": {"name":"独轮手推车","effect":"用来搬运泥土的独轮车，常见于建筑工地。"},
+    "ja": {"name":"一輪車","effect":"土を運ぶための手押し車。工事現場でよく使われる。"},
+    "en": {"name":"Wheelbarrow","effect":"A single-wheel cart often used to move soil on building sites."}
+  },
+  {
+    "number": "17421",
+    "rank": "H",
+    "limit": "∞",
+    "zh": {"name":"枕头","effect":"睡觉时垫在头下，枕起来很舒服。"},
+    "ja": {"name":"枕","effect":"寝るときに頭をのせる、寝心地のよい寝具。"},
+    "en": {"name":"Pillow","effect":"A comfortable cushion to rest your head on while sleeping."}
+  },
+  {
+    "number": "17423",
+    "rank": "H",
+    "limit": "∞",
+    "zh": {"name":"被子","effect":"盖在身上既不闷热，也不沉重。"},
+    "ja": {"name":"掛け布団","effect":"暑すぎず、重すぎない寝具。"},
+    "en": {"name":"Quilt","effect":"Light bedding that keeps you warm without overheating."}
+  },
+  {
+    "number": "18232",
+    "rank": "H",
+    "limit": "∞",
+    "zh": {"name":"毛巾","effect":"布料厚实，吸水性很好。"},
+    "ja": {"name":"タオル","effect":"厚手で水をよく吸う布。"},
+    "en": {"name":"Towel","effect":"Thick fabric that readily absorbs water."}
+  },
+  {
+    "number": "18790",
+    "rank": "H",
+    "limit": "∞",
+    "zh": {"name":"口罩","effect":"遮住口部，用带子在脑后系紧。"},
+    "ja": {"name":"マスク","effect":"口を覆い、頭の後ろでひもを結んで留める。"},
+    "en": {"name":"Mask","effect":"Covers the mouth and ties behind the head."}
+  },
+  {
+    "number": "21132",
+    "rank": "H",
+    "limit": "∞",
+    "zh": {"name":"箭","effect":"可用弓或弩发射，箭头十分锋利。"},
+    "ja": {"name":"矢","effect":"弓やクロスボウで放つ矢。先端はとても鋭い。"},
+    "en": {"name":"Arrow","effect":"A sharp-tipped projectile for a bow or crossbow."}
+  },
+  {
+    "number": "21229",
+    "rank": "H",
+    "limit": "∞",
+    "zh": {"name":"树木","effect":"能长得十分高大的树。"},
+    "ja": {"name":"木","effect":"大きく成長する樹木。"},
+    "en": {"name":"Tree","effect":"A tree that can grow to a considerable size."}
+  },
+  {
+    "number": "21244",
+    "rank": "H",
+    "limit": "∞",
+    "zh": {"name":"仙人掌","effect":"主要生长在干旱地带的植物。"},
+    "ja": {"name":"サボテン","effect":"主に乾燥した土地に生える植物。"},
+    "en": {"name":"Cactus","effect":"A plant that thrives in dry ground."}
+  },
+  {
+    "number": "21449",
+    "rank": "H",
+    "limit": "∞",
+    "zh": {"name":"石头","effect":"随处可见的普通石头，质地坚硬，大小不一。"},
+    "ja": {"name":"石","effect":"どこにでもある硬い石。大きさはさまざま。"},
+    "en": {"name":"Rock","effect":"An ordinary hard stone found in a range of sizes."}
+  },
+  {
+    "number": "21673",
+    "rank": "H",
+    "limit": "∞",
+    "zh": {"name":"常春藤","effect":"攀附建筑物生长，藤蔓能爬满整面墙。"},
+    "ja": {"name":"ツタ","effect":"建物に絡みつき、壁一面に広がる植物。"},
+    "en": {"name":"Ivy","effect":"A climbing plant that can cover an entire wall."}
+  },
+  {
+    "number": "21761",
+    "rank": "H",
+    "limit": "∞",
+    "zh": {"name":"玻璃杯","effect":"盛放饮料的小杯子。"},
+    "ja": {"name":"グラス","effect":"飲み物を入れる小さなガラスの器。"},
+    "en": {"name":"Glass","effect":"A small glass for serving drinks."}
+  },
+  {
+    "number": "21983",
+    "rank": "H",
+    "limit": "∞",
+    "zh": {"name":"餐叉","effect":"用来叉取食物的餐具，尖端扎到人会有点疼。"},
+    "ja": {"name":"フォーク","effect":"食べ物を刺して使う食器。先が当たると少し痛い。"},
+    "en": {"name":"Fork","effect":"A dining utensil whose prongs can give you a painful poke."}
+  },
+  {
+    "number": "21987",
+    "rank": "H",
+    "limit": "∞",
+    "zh": {"name":"盘子","effect":"结实的大餐盘，能盛下满满一餐。"},
+    "ja": {"name":"皿","effect":"たっぷり料理を盛れる大きくて丈夫な皿。"},
+    "en": {"name":"Plate","effect":"A sturdy dish large enough for a generous meal."}
+  },
+  {
+    "number": "23665",
+    "rank": "H",
+    "limit": "∞",
+    "zh": {"name":"砖块","effect":"用于砌墙和建造房屋的建筑材料。"},
+    "ja": {"name":"レンガ","effect":"壁や家を造るときに積み上げる建材。"},
+    "en": {"name":"Brick","effect":"A building block for walls and houses."}
+  },
+  {
+    "number": "23669",
+    "rank": "H",
+    "limit": "∞",
+    "zh": {"name":"大型铺路石","effect":"用来铺设路面的大石板，铺好后便于行走。"},
+    "ja": {"name":"大きな敷石","effect":"道に敷く大きな石板。足元が平らになり歩きやすい。"},
+    "en": {"name":"Large Paving Stone","effect":"A broad slab that makes a path easier to walk on."}
+  },
+  {
+    "number": "23670",
+    "rank": "H",
+    "limit": "∞",
+    "zh": {"name":"铺路石","effect":"用于铺路的小石板，尺寸适合填补路面的坑洞。"},
+    "ja": {"name":"敷石","effect":"道を舗装する小さな石。路面の穴を埋めるのにちょうどよい。"},
+    "en": {"name":"Paving Stone","effect":"A small paving slab that fits into gaps in the road."}
+  },
+  {
+    "number": "25003",
+    "rank": "H",
+    "limit": "∞",
+    "zh": {"name":"岩块","effect":"一块从岩石上断裂下来的石块，表面粗糙。"},
+    "ja": {"name":"岩のかけら","effect":"大きな岩から割れ落ちた、表面の粗い石。"},
+    "en": {"name":"Boulder","effect":"A rough chunk broken off a larger rock."}
+  },
+  {
+    "number": "25008",
+    "rank": "H",
+    "limit": "∞",
+    "zh": {"name":"巨石","effect":"体积庞大，凭人力很难推动。"},
+    "ja": {"name":"大岩","effect":"押してもなかなか動かない巨大な岩。"},
+    "en": {"name":"Large Rock","effect":"An enormous rock that barely budges when pushed."}
+  }
+]

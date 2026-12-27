@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { readFile, readdir } from "node:fs/promises";
 import test from "node:test";
+import { cards, CARDS_PER_PAGE, firstGeneralPage, pageCount, lookup, searchCards } from "../app/catalog.mjs";
 
 const root = new URL("../", import.meta.url);
 
@@ -73,9 +74,46 @@ test("contains 100 full images and 100 thumbnails for each language", async () =
   }
 });
 
+test("appends five general pages and looks up sparse card numbers", async () => {
+  assert.equal(CARDS_PER_PAGE, 10);
+  assert.equal(firstGeneralPage, 10);
+  assert.equal(pageCount, 15);
+  assert.equal(cards.length, 144);
+  assert.equal(lookup("7"), 7);
+  assert.equal(lookup("099"), 99);
+  assert.equal(lookup("100"), 100);
+  assert.equal(lookup("110"), 103);
+  assert.equal(lookup("103"), -1);
+  assert.equal(lookup("1001"), -1);
+  assert.equal(lookup("25008"), 143);
+  assert.equal(lookup("10338"), lookup("10388"));
+  const files = [];
+  for (const [index, card] of cards.entries()) {
+    assert.equal(lookup(card.number), index);
+    if (index < 100) continue;
+    assert.ok(Number(card.number) > Number(cards[index - 1].number));
+    for (const lang of ["zh", "ja", "en"]) {
+      assert.ok(card[lang].name && card[lang].effect);
+    }
+    files.push(card.number + ".webp");
+  }
+  for (const kind of ["cards", "thumbs"]) {
+    assert.deepEqual((await readdir(new URL("public/" + kind + "/general/", root))).sort(), files.sort());
+  }
+});
+
+test("searches across pocket types and languages, ranking exact ids first", () => {
+  for (const term of ["泡泡马", "バブルホース", "bubble horse", "白泡"]) {
+    assert.equal(searchCards(term)[0].number, "585");
+  }
+  assert.equal(searchCards("100")[0].number, "100");
+  assert.equal(searchCards("10338")[0].number, "10388");
+  assert.equal(searchCards("黄金指南")[0].number, "010");
+});
+
 test("ships the requested binder interactions", async () => {
   const page = await readFile(new URL("app/page.tsx", root), "utf8");
-  assert.match(page, /CARDS_PER_PAGE = 10/);
+  assert.match(page, /pocket-tabs/);
   assert.match(page, /finishBookSwipe/);
   assert.match(page, /finishCardSwipe/);
   assert.match(page, /jumpToCard/);

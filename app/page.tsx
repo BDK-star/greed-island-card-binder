@@ -1,20 +1,20 @@
 "use client";
 
 import { FormEvent, KeyboardEvent, useEffect, useMemo, useRef, useState } from "react";
-import cards from "./card-data.json";
+import { cards, CARDS_PER_PAGE, firstGeneralPage, pageCount as PAGE_COUNT, lookup, searchCards } from "./catalog.mjs";
 
 type Language = "zh" | "ja" | "en";
 type Card = (typeof cards)[number];
 
-const CARDS_PER_PAGE = 10;
-const PAGE_COUNT = Math.ceil(cards.length / CARDS_PER_PAGE);
-
 const copy = {
   zh: {
     title: "贪婪之岛",
-    subtitle: "指定口袋卡册",
+    subtitle: "口袋卡册",
+    specified: "指定卡片",
+    general: "一般卡片",
+    missing: "卡册未收录此编号",
     open: "点击开启卡册",
-    archive: "指定口袋 · No.000—099",
+    archive: "指定卡片 100 张 · 一般卡片 44 张",
     search: "搜索卡名或效果",
     jump: "输入编号",
     go: "跳转",
@@ -31,9 +31,12 @@ const copy = {
   },
   ja: {
     title: "グリードアイランド",
-    subtitle: "指定ポケットカード",
+    subtitle: "カードバインダー",
+    specified: "指定ポケット",
+    general: "一般カード",
+    missing: "未収録の番号です",
     open: "タップしてバインダーを開く",
-    archive: "指定ポケット · No.000—099",
+    archive: "指定ポケット 100枚 · 一般カード 44枚",
     search: "カード名・効果を検索",
     jump: "番号を入力",
     go: "移動",
@@ -50,9 +53,12 @@ const copy = {
   },
   en: {
     title: "Greed Island",
-    subtitle: "Specified Slot Binder",
+    subtitle: "Card Binder",
+    specified: "Specified",
+    general: "Free Pocket",
+    missing: "Card number not in this binder",
     open: "Tap to open the binder",
-    archive: "Specified slots · No.000—099",
+    archive: "100 specified cards · 44 free pocket cards",
     search: "Search card name or effect",
     jump: "Enter number",
     go: "Go",
@@ -75,8 +81,28 @@ const languageLabels: Record<Language, string> = {
   en: "EN",
 };
 
-function imagePath(kind: "cards" | "thumbs", language: Language, number: string) {
-  return `./${kind}/${language}/${number}.webp`;
+function CardFace({ kind, language, card }: {
+  kind: "cards" | "thumbs";
+  language: Language;
+  card: Card;
+}) {
+  const general = lookup(card.number) >= firstGeneralPage * CARDS_PER_PAGE;
+  const full = kind === "cards";
+  const face = (
+    <img
+      src={`./${kind}/${general ? "general" : language}/${card.number}.webp`}
+      alt={full ? `No.${card.number} ${card[language].name}` : ""}
+      loading={full ? "eager" : "lazy"}
+    />
+  );
+  if (!general || language === "en") return face;
+  return (
+    <span className="translated-face" lang={language}>
+      {face}
+      <span className="face-title" aria-hidden="true">{card[language].name}</span>
+      <span className="face-effect" aria-hidden="true">{card[language].effect}</span>
+    </span>
+  );
 }
 
 export default function Home() {
@@ -85,49 +111,39 @@ export default function Home() {
   const [page, setPage] = useState(0);
   const [query, setQuery] = useState("");
   const [jumpNumber, setJumpNumber] = useState("");
+  const [missing, setMissing] = useState(false);
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
   const [highlighted, setHighlighted] = useState<number | null>(null);
   const bookTouchStart = useRef<number | null>(null);
   const cardTouchStart = useRef<number | null>(null);
   const t = copy[language];
 
-  const pageCards = cards.slice(page * CARDS_PER_PAGE, (page + 1) * CARDS_PER_PAGE);
+  const visiblePage = selectedIndex === null ? page : Math.floor(selectedIndex / CARDS_PER_PAGE);
+  const isGeneral = visiblePage >= firstGeneralPage;
+  const pageCards = cards.slice(visiblePage * CARDS_PER_PAGE, (visiblePage + 1) * CARDS_PER_PAGE);
   const normalizedQuery = query.trim().toLocaleLowerCase();
-  const searchResults = useMemo(() => {
-    if (!normalizedQuery) return [];
-    return cards.filter((card) => {
-      const text = [
-        card.number,
-        card.zh.name,
-        card.zh.effect,
-        card.ja.name,
-        card.ja.effect,
-        card.en.name,
-        card.en.effect,
-      ]
-        .join(" ")
-        .toLocaleLowerCase();
-      return text.includes(normalizedQuery);
-    });
-  }, [normalizedQuery]);
+  const searchResults = useMemo(() => searchCards(normalizedQuery), [normalizedQuery]);
 
   const selectedCard = selectedIndex === null ? null : cards[selectedIndex];
 
   useEffect(() => {
     const onKeyDown = (event: globalThis.KeyboardEvent) => {
       if (selectedIndex !== null) {
-        if (event.key === "Escape") setSelectedIndex(null);
+        if (event.key === "Escape") {
+          setPage(visiblePage);
+          setSelectedIndex(null);
+        }
         if (event.key === "ArrowLeft") setSelectedIndex(Math.max(0, selectedIndex - 1));
         if (event.key === "ArrowRight") setSelectedIndex(Math.min(cards.length - 1, selectedIndex + 1));
         return;
       }
-      if (!isOpen) return;
+      if (!isOpen || event.target instanceof HTMLInputElement) return;
       if (event.key === "ArrowLeft") setPage((value) => Math.max(0, value - 1));
       if (event.key === "ArrowRight") setPage((value) => Math.min(PAGE_COUNT - 1, value + 1));
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [isOpen, selectedIndex]);
+  }, [isOpen, selectedIndex, visiblePage]);
 
   useEffect(() => {
     if (highlighted === null) return;
@@ -136,7 +152,8 @@ export default function Home() {
   }, [highlighted]);
 
   const openCard = (card: Card) => {
-    const index = Number(card.number);
+    const index = lookup(card.number);
+    setMissing(false);
     setPage(Math.floor(index / CARDS_PER_PAGE));
     setSelectedIndex(index);
     setQuery("");
@@ -145,11 +162,13 @@ export default function Home() {
   const jumpToCard = (event: FormEvent) => {
     event.preventDefault();
     if (jumpNumber === "") return;
-    const index = Math.min(99, Math.max(0, Number.parseInt(jumpNumber, 10)));
-    if (Number.isNaN(index)) return;
+    const index = lookup(jumpNumber);
+    setQuery("");
+    setMissing(index < 0);
+    if (index < 0) return;
     setPage(Math.floor(index / CARDS_PER_PAGE));
     setHighlighted(index);
-    setJumpNumber(index.toString().padStart(3, "0"));
+    setJumpNumber(cards[index].number);
   };
 
   const finishBookSwipe = (clientX: number) => {
@@ -245,7 +264,7 @@ export default function Home() {
           <span className="search-icon" aria-hidden="true" />
           <input
             value={query}
-            onChange={(event) => setQuery(event.target.value)}
+            onChange={(event) => { setQuery(event.target.value); setMissing(false); }}
             placeholder={t.search}
             aria-label={t.search}
           />
@@ -257,9 +276,9 @@ export default function Home() {
           {normalizedQuery && (
             <div className="search-results" role="listbox" aria-label={t.results}>
               {searchResults.length ? (
-                searchResults.slice(0, 30).map((card) => (
+                searchResults.map((card) => (
                   <button key={card.number} onClick={() => openCard(card)} role="option">
-                    <img src={imagePath("thumbs", language, card.number)} alt="" />
+                    <CardFace kind="thumbs" language={language} card={card} />
                     <span>
                       <b>No.{card.number}</b>
                       <strong>{card[language].name}</strong>
@@ -275,18 +294,19 @@ export default function Home() {
         </div>
         <form className="jump-form" onSubmit={jumpToCard}>
           <input
-            type="number"
-            min="0"
-            max="99"
+            type="text"
+            maxLength={5}
+            aria-invalid={missing}
             inputMode="numeric"
             value={jumpNumber}
-            onChange={(event) => setJumpNumber(event.target.value)}
+            onChange={(event) => { setJumpNumber(event.target.value); setMissing(false); }}
             onKeyDown={onJumpInputKeyDown}
             placeholder="No."
             aria-label={t.jump}
           />
           <button type="submit">{t.go}</button>
         </form>
+        {missing && <p className="jump-error" role="alert">{t.missing}</p>}
       </section>
 
       <section
@@ -299,16 +319,27 @@ export default function Home() {
             <span key={index} />
           ))}
         </div>
-        <div className="book-page" key={`${language}-${page}`}>
+        <div className="book-page" key={`${language}-${visiblePage}`}>
           <div className="page-heading">
-            <span>{t.archive}</span>
+            <div className="pocket-tabs">
+              {[t.specified, t.general].map((label, index) => (
+                <button key={label} aria-pressed={isGeneral === (index === 1)}
+                  onClick={() => {
+                    setPage(index ? firstGeneralPage : 0);
+                    setQuery("");
+                    setMissing(false);
+                  }}>
+                  {label}
+                </button>
+              ))}
+            </div>
             <strong>
-              {t.page} {page + 1}/{PAGE_COUNT}
+              {visiblePage + 1} / {PAGE_COUNT}
             </strong>
           </div>
           <div className="card-grid">
             {pageCards.map((card) => {
-              const index = Number(card.number);
+              const index = lookup(card.number);
               return (
                 <button
                   key={card.number}
@@ -317,11 +348,7 @@ export default function Home() {
                   aria-label={`No.${card.number} ${card[language].name}`}
                 >
                   <span className="slot-pocket">
-                    <img
-                      src={imagePath("thumbs", language, card.number)}
-                      alt={`${card[language].name} thumbnail`}
-                      loading="lazy"
-                    />
+                    <CardFace kind="thumbs" language={language} card={card} />
                   </span>
                   <span className="slot-meta">
                     <b>{card.number}</b>
@@ -330,6 +357,9 @@ export default function Home() {
                 </button>
               );
             })}
+            {Array.from({ length: CARDS_PER_PAGE - pageCards.length }, (_, i) => (
+              <span key={i} className="empty-pocket" aria-hidden="true" />
+            ))}
           </div>
           <p className="swipe-hint">{t.swipe}</p>
         </div>
@@ -377,7 +407,7 @@ export default function Home() {
                 <span>No.{selectedCard.number}</span>
                 <strong>{selectedCard[language].name}</strong>
               </div>
-              <button className="icon-button" onClick={() => setSelectedIndex(null)} aria-label={t.close}>
+              <button className="icon-button" onClick={() => { setPage(visiblePage); setSelectedIndex(null); }} aria-label={t.close}>
                 <span aria-hidden="true">×</span>
               </button>
             </header>
@@ -390,10 +420,11 @@ export default function Home() {
               >
                 ‹
               </button>
-              <img
+              <CardFace
                 key={`${language}-${selectedCard.number}`}
-                src={imagePath("cards", language, selectedCard.number)}
-                alt={`No.${selectedCard.number} ${selectedCard[language].name}`}
+                kind="cards"
+                language={language}
+                card={selectedCard}
               />
               <button
                 className="modal-arrow modal-arrow-right"
