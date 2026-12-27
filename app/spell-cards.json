@@ -1,0 +1,362 @@
+[
+  {
+    "number": "1001",
+    "rank": "G",
+    "limit": "200",
+    "tags": ["long","regular"],
+    "zh": {"name":"偷窥","effect":"查看在游戏里见过的一名玩家的全部自由口袋。"},
+    "ja": {"name":"盗視","effect":"ゲーム内で会った相手を一人選び、フリーポケットの中身をすべて確認する。"},
+    "en": {"name":"Peek","effect":"Inspect all free slots of a player you have met in the game."}
+  },
+  {
+    "number": "1002",
+    "rank": "F",
+    "limit": "150",
+    "tags": ["long","regular"],
+    "zh": {"name":"透视","effect":"查看在游戏里见过的一名玩家的全部指定口袋。"},
+    "ja": {"name":"透視","effect":"ゲーム内で会った相手を一人選び、指定ポケットの全ページを見る。"},
+    "en": {"name":"Fluoroscopy","effect":"Inspect every specified slot of a player you have met in the game."}
+  },
+  {
+    "number": "1003",
+    "rank": "G",
+    "limit": "400",
+    "tags": ["short","defense","guard"],
+    "zh": {"name":"防壁","effect":"抵挡其他玩家施放的一次攻击咒语。"},
+    "ja": {"name":"防壁","effect":"他のプレイヤーが放った攻撃呪文を一度だけ防ぐ。"},
+    "en": {"name":"Defensive Wall","effect":"Block a single attack spell cast by another player."}
+  },
+  {
+    "number": "1004",
+    "rank": "E",
+    "limit": "120",
+    "tags": ["short","defense","guard"],
+    "zh": {"name":"反射","effect":"将袭来的攻击咒语反弹给施法者，让对方承受效果。"},
+    "ja": {"name":"反射","effect":"受けた攻撃呪文を跳ね返し、術者自身にその効果を与える。"},
+    "en": {"name":"Reflect","effect":"Bounce an incoming attack spell back at its caster."}
+  },
+  {
+    "number": "1005",
+    "rank": "C",
+    "limit": "50",
+    "tags": ["long","regular"],
+    "zh": {"name":"磁力","effect":"飞到一名指定玩家的身边。只限在游戏中见过的人。"},
+    "ja": {"name":"磁力","effect":"ゲーム内で会ったことのある相手を指定し、その人のもとへ飛ぶ。"},
+    "en": {"name":"Magnetic Force","effect":"Fly to a chosen player you have met in the game."}
+  },
+  {
+    "number": "1006",
+    "rank": "F",
+    "limit": "170",
+    "tags": ["short","attack"],
+    "zh": {"name":"扒手","effect":"从一名玩家的自由口袋里随机偷走一张卡。"},
+    "ja": {"name":"掏摸","effect":"相手一人のフリーポケットから、無作為に一枚を盗む。"},
+    "en": {"name":"Pickpocket","effect":"Steal a random card from another player’s free slots."}
+  },
+  {
+    "number": "1007",
+    "rank": "C",
+    "limit": "50",
+    "tags": ["short","attack"],
+    "zh": {"name":"盗窃","effect":"从一名玩家的指定口袋里随机偷走一张卡。"},
+    "ja": {"name":"窃盗","effect":"相手一人の指定ポケットから、無作為に一枚を盗む。"},
+    "en": {"name":"Thief","effect":"Steal a random card from another player’s specified slots."}
+  },
+  {
+    "number": "1008",
+    "rank": "E",
+    "limit": "100",
+    "tags": ["short","attack"],
+    "zh": {"name":"交换","effect":"从自己和对方的卡片中各随机抽出一张，互相交换。"},
+    "ja": {"name":"交換","effect":"自分と相手の手持ちから一枚ずつ無作為に選んで交換する。"},
+    "en": {"name":"Trade","effect":"Swap one of your cards with one of another player’s cards. Both are picked at random."}
+  },
+  {
+    "number": "1009",
+    "rank": "G",
+    "limit": "380",
+    "tags": ["long","regular"],
+    "zh": {"name":"再来","effect":"选择一座曾经到过的城镇，立即飞回那里。"},
+    "ja": {"name":"再来","effect":"訪れたことのある街を一つ選び、そこへ飛ぶ。"},
+    "en": {"name":"Return","effect":"Fly back to a town you have already visited."}
+  },
+  {
+    "number": "1010",
+    "rank": "A",
+    "limit": "20",
+    "tags": ["short","regular"],
+    "zh": {"name":"拟态","effect":"将自己的一张卡变成持有的另一张卡，计入新卡的限量。若已达上限，变化失败，「拟态」被销毁。"},
+    "ja": {"name":"擬態","effect":"手持ちの一枚を別の手持ちカードに変える。枚数は変身後の種類で数え、上限なら変化せず「擬態」が消える。"},
+    "en": {"name":"Mimic","effect":"Turn one card you own into another you own. It counts toward the new card’s limit. If that limit is full, Mimic is lost and nothing changes."}
+  },
+  {
+    "number": "1011",
+    "rank": "D",
+    "limit": "70",
+    "tags": ["short","regular"],
+    "zh": {"name":"复制","effect":"随机变成对方指定口袋中的一张卡。若口袋为空或目标卡已达限量，「复制」便会消失。"},
+    "ja": {"name":"複製","effect":"相手の指定ポケットから無作為に一枚を選び、そのカードに変身する。空の場合や枚数が上限の場合は消滅する。"},
+    "en": {"name":"Clone","effect":"Become a random card from the target’s specified slots. Clone vanishes if the slots are empty or the chosen card is at its limit."}
+  },
+  {
+    "number": "1012",
+    "rank": "F",
+    "limit": "140",
+    "tags": ["short","regular"],
+    "zh": {"name":"迁移","effect":"将一名玩家送往岛上的某个地方。"},
+    "ja": {"name":"左遷","effect":"相手一人を島のどこかへ飛ばす。"},
+    "en": {"name":"Relegate","effect":"Send a player to an unspecified location on the island."}
+  },
+  {
+    "number": "1013",
+    "rank": "D",
+    "limit": "65",
+    "tags": ["short","regular"],
+    "zh": {"name":"初心","effect":"将一名玩家送回游戏的起点。"},
+    "ja": {"name":"初心","effect":"プレイヤー一人をゲームの出発地点に送り返す。"},
+    "en": {"name":"Origin","effect":"Send a player back to the starting point."}
+  },
+  {
+    "number": "1014",
+    "rank": "B",
+    "limit": "30",
+    "tags": ["short","regular"],
+    "zh": {"name":"离开","effect":"让一名玩家飞离贪婪之岛。"},
+    "ja": {"name":"離脱","effect":"プレイヤー一人をグリードアイランドの外へ送り出す。"},
+    "en": {"name":"Leave","effect":"Transport one player off Greed Island."}
+  },
+  {
+    "number": "1015",
+    "rank": "D",
+    "limit": "70",
+    "tags": ["long","regular"],
+    "zh": {"name":"念视","effect":"查看一名指定玩家的全部卡片资料。"},
+    "ja": {"name":"念視","effect":"プレイヤーを一人指定し、その人の全カード情報を確認する。"},
+    "en": {"name":"Clairvoyance","effect":"Read all of a chosen player’s card data."}
+  },
+  {
+    "number": "1016",
+    "rank": "F",
+    "limit": "200",
+    "tags": ["short","regular"],
+    "zh": {"name":"漂流","effect":"飞往一座未到过的城镇。若已走遍所有城镇，则留在原地，卡片消失。"},
+    "ja": {"name":"漂流","effect":"まだ訪れていない街へ飛ぶ。全ての街を訪問済みなら、移動せずにカードが消える。"},
+    "en": {"name":"Drift","effect":"Fly to an unvisited town. If you have visited every town, stay put and lose the card."}
+  },
+  {
+    "number": "1017",
+    "rank": "F",
+    "limit": "200",
+    "tags": ["short","regular"],
+    "zh": {"name":"冲突","effect":"飞到随机一名未见过的玩家身边。若已见过所有在场玩家，则留在原地，卡片消失。"},
+    "ja": {"name":"衝突","effect":"面識のないプレイヤーのもとへ飛ぶ。ゲーム内に初対面の人がいなければ、移動せずにカードが消える。"},
+    "en": {"name":"Collision","effect":"Fly to a random player you have never met. If you know everyone in the game, stay put and lose the card."}
+  },
+  {
+    "number": "1018",
+    "rank": "B",
+    "limit": "25",
+    "tags": ["short","special"],
+    "zh": {"name":"征收","effect":"从施法者周围半径20米内的每名玩家手中随机夺取一张卡。"},
+    "ja": {"name":"徴収","effect":"術者を中心に半径20メートル以内にいる各プレイヤーから、無作為に一枚ずつ奪う。"},
+    "en": {"name":"Levy","effect":"Take one random card from each player within 20 meters of the caster."}
+  },
+  {
+    "number": "1019",
+    "rank": "F",
+    "limit": "200",
+    "tags": ["short","defense","guard"],
+    "zh": {"name":"城门","effect":"抵挡其他玩家施放的一次近距离咒语。"},
+    "ja": {"name":"城門","effect":"他のプレイヤーによる近距離の呪文を一度だけ防ぐ。"},
+    "en": {"name":"Drawbridge","effect":"Block one short-range spell from another player."}
+  },
+  {
+    "number": "1020",
+    "rank": "C",
+    "limit": "40",
+    "tags": ["short","regular"],
+    "zh": {"name":"赝品","effect":"变成001至099号中的任意一张。可放入指定口袋，但不能变成道具，不计入通关收集或卡化限量。"},
+    "ja": {"name":"贋作","effect":"001〜099の好きな一枚に化ける。指定ポケットに入るが、アイテム化できず、コンプリートにも限度枚数にも数えない。"},
+    "en": {"name":"Fake","effect":"Imitate any card from 001 to 099. It fits in its slot but cannot become an item or count toward completion or the card limit."}
+  },
+  {
+    "number": "1021",
+    "rank": "B",
+    "limit": "30",
+    "tags": ["short","attack"],
+    "zh": {"name":"抢夺","effect":"从一名玩家手中选定一张卡并夺走。"},
+    "ja": {"name":"強奪","effect":"相手一人の持ち札から好きな一枚を選んで奪う。"},
+    "en": {"name":"Mug","effect":"Choose and take one card from another player."}
+  },
+  {
+    "number": "1022",
+    "rank": "C",
+    "limit": "40",
+    "tags": ["short","attack"],
+    "zh": {"name":"堕落","effect":"把对方一张B级以上的卡变为自选的D级以下卡，计入新卡限量。无合适目标或已达上限时咒语消失。变后与指定口袋编号不符的卡会被销毁。"},
+    "ja": {"name":"墜落","effect":"相手のB以上の一枚を選び、任意のD以下のカードに変える。対象なし、または変身先が枚数上限なら呪文は消滅。指定枠と番号が合わなくなったカードは壊れる。"},
+    "en": {"name":"Corruption","effect":"Change a target card of rank B or higher into a chosen card of rank D or lower. The new limit applies. With no valid target or no copies left, the spell is lost. A card in a mismatched slot is destroyed."}
+  },
+  {
+    "number": "1023",
+    "rank": "B",
+    "limit": "25",
+    "tags": ["short","attack"],
+    "zh": {"name":"妥协","effect":"销毁对方一张A级以上的卡。对方可自选一张低三级的卡补偿，若已达限量则无法获得。若没有合适的目标，「妥协」退还施法者。"},
+    "ja": {"name":"妥協","effect":"相手のA以上の一枚を破壊。相手は三ランク下の好きな一枚を得るが、上限なら受け取れない。対象がなければ「妥協」は術者に戻る。"},
+    "en": {"name":"Compromise","effect":"Destroy a card ranked A or higher. Its owner picks a replacement three ranks lower, unless that card is at its limit. With no valid target, Compromise returns to the caster."}
+  },
+  {
+    "number": "1024",
+    "rank": "D",
+    "limit": "80",
+    "tags": ["short","regular"],
+    "zh": {"name":"看破","effect":"还原对方用「赝品」「复制」「拟态」变出的所有卡。还原后与指定口袋编号不符的卡会被销毁。「看破」不受这三种咒语影响。"},
+    "ja": {"name":"看破","effect":"相手の「贋作」「複製」「擬態」による変化を全て解く。指定枠と番号が合わないカードは壊れる。「看破」自体はこの三呪文の対象外。"},
+    "en": {"name":"Dispel","effect":"Undo Fake, Clone and Mimic on all of a player’s cards. Destroy cards left in mismatched slots. These three spells cannot target Dispel itself."}
+  },
+  {
+    "number": "1025",
+    "rank": "F",
+    "limit": "200",
+    "tags": ["short","defense","lasting"],
+    "zh": {"name":"暗幕","effect":"挡下一次「偷窥」或「透视」。效果持续期间重复施放不会增加次数。"},
+    "ja": {"name":"暗幕","effect":"「盗視」か「透視」を一度防ぐ。効果が残っている間に重ねがけしても回数は増えない。"},
+    "en": {"name":"Blackout Curtain","effect":"Block one use of Peek or Fluoroscopy. Casting again while protected does not add another charge."}
+  },
+  {
+    "number": "1026",
+    "rank": "A",
+    "limit": "20",
+    "tags": ["short","defense","lasting"],
+    "zh": {"name":"圣水","effect":"抵挡其他玩家的攻击咒语10次。效果不能叠加。「圣水」本身不会被咒语夺走或破坏。"},
+    "ja": {"name":"聖水","effect":"相手の攻撃呪文を10回防ぐ。重ねがけは無効。「聖水」自体は呪文で奪われたり壊されたりしない。"},
+    "en": {"name":"Holy Water","effect":"Block ten attack spells. Charges do not stack. Holy Water itself cannot be stolen or destroyed by spells."}
+  },
+  {
+    "number": "1027",
+    "rank": "E",
+    "limit": "90",
+    "tags": ["short","attack"],
+    "zh": {"name":"追踪","effect":"随时掌握一名玩家的当前位置，直到对方离开游戏。"},
+    "ja": {"name":"追跡","effect":"指定した相手がゲームから出るまで、その人の現在地がいつでもわかる。"},
+    "en": {"name":"Trace","effect":"Track a player’s current position until they leave the game."}
+  },
+  {
+    "number": "1028",
+    "rank": "E",
+    "limit": "100",
+    "tags": ["short","attack"],
+    "zh": {"name":"投石","effect":"随机破坏对方自由口袋里的一张卡。若口袋为空，「投石」消失。"},
+    "ja": {"name":"投石","effect":"相手のフリーポケットから無作為に一枚を破壊する。空なら「投石」が消える。"},
+    "en": {"name":"Rock Toss","effect":"Destroy a random card in the target’s free slots. If they are empty, Rock Toss is lost."}
+  },
+  {
+    "number": "1029",
+    "rank": "B",
+    "limit": "25",
+    "tags": ["short","attack"],
+    "zh": {"name":"凶弹","effect":"随机破坏对方指定口袋里的一张卡。若口袋为空，「凶弹」消失。"},
+    "ja": {"name":"凶弾","effect":"相手の指定ポケットから無作為に一枚を破壊する。空なら「凶弾」が消える。"},
+    "en": {"name":"Bullet","effect":"Destroy a random card in the target’s specified slots. If they are empty, Bullet is lost."}
+  },
+  {
+    "number": "1030",
+    "rank": "E",
+    "limit": "120",
+    "tags": ["long","regular"],
+    "zh": {"name":"路标","effect":"输入编号，查明对应道具的所在地。000号除外。"},
+    "ja": {"name":"道標","effect":"番号を選ぶと、そのアイテムの所在がわかる。000番は対象外。"},
+    "en": {"name":"Guidepost","effect":"Locate an item by number, except for No.000."}
+  },
+  {
+    "number": "1031",
+    "rank": "G",
+    "limit": "400",
+    "tags": ["long","regular"],
+    "zh": {"name":"分析","effect":"按编号查看道具卡的说明。000号除外。"},
+    "ja": {"name":"解析","effect":"選んだ番号のアイテムカードの説明を読む。000番は対象外。"},
+    "en": {"name":"Analysis","effect":"Read the description of an item card by number, except for No.000."}
+  },
+  {
+    "number": "1032",
+    "rank": "G",
+    "limit": "350",
+    "tags": ["short","regular"],
+    "zh": {"name":"宝签","effect":"随机变成一张道具卡。"},
+    "ja": {"name":"宝籤","effect":"何か一枚のアイテムカードに無作為に変身する。"},
+    "en": {"name":"Lottery","effect":"Turn into a random item card."}
+  },
+  {
+    "number": "1033",
+    "rank": "C",
+    "limit": "50",
+    "tags": ["short","attack"],
+    "zh": {"name":"紧贴","effect":"随时查看一名玩家所有指定口袋的资料，直到对方离开游戏。"},
+    "ja": {"name":"密着","effect":"相手がゲームから出るまで、その人の指定ポケットの全情報をいつでも確認できる。"},
+    "en": {"name":"Cling","effect":"Monitor every specified slot of one player until they leave the game."}
+  },
+  {
+    "number": "1034",
+    "rank": "D",
+    "limit": "55",
+    "tags": ["short","regular"],
+    "zh": {"name":"净化","effect":"解除攻击咒语造成的变形。若原卡已达限量，改以道具形态还原，且不能再卡化。若还原的是咒语，须立即使用，否则消失。"},
+    "ja": {"name":"浄化","effect":"攻撃呪文による変身を解く。元のカードが上限なら再カード化できないアイテムとして戻る。その場合、呪文は即座に使わないと消える。"},
+    "en": {"name":"Purify","effect":"Reverse a transformation caused by an attack spell. If the original card is at its limit, it returns as an item that cannot be carded again. A spell restored this way must be used immediately or it vanishes."}
+  },
+  {
+    "number": "1035",
+    "rank": "S",
+    "limit": "10",
+    "tags": ["short","defense","lasting"],
+    "zh": {"name":"坚牢","effect":"选择一页指定口袋。只要卡片留在该页，就不会被咒语夺走或破坏。不能选择自由口袋。"},
+    "ja": {"name":"堅牢","effect":"指定ポケットの一ページを守る。そこに入っている限り、カードは呪文で奪われたり破壊されたりしない。フリーポケットは選べない。"},
+    "en": {"name":"Fortress","effect":"Protect a specified page. Cards on it cannot be stolen or destroyed by spells while they remain there. Free slots cannot be chosen."}
+  },
+  {
+    "number": "1036",
+    "rank": "S",
+    "limit": "10",
+    "tags": ["long","regular","lasting"],
+    "zh": {"name":"神眼","effect":"离开游戏前，可随时对001至099号的所有卡使用「分析」和「名单」的效果。"},
+    "ja": {"name":"神眼","effect":"ゲームを出るまで、001〜099の全カードについて「解析」と「名簿」の情報をいつでも得られる。"},
+    "en": {"name":"Eye of God","effect":"Gain the effects of Analysis and List for cards 001 through 099 until you leave the game."}
+  },
+  {
+    "number": "1037",
+    "rank": "F",
+    "limit": "170",
+    "tags": ["short","regular"],
+    "zh": {"name":"再生","effect":"将已解除卡化的C级或以下道具重新变成卡片。若该卡已达限量，则无法卡化，「再生」消失。"},
+    "ja": {"name":"再生","effect":"カード化を解いたCランク以下の品を再びカードにする。枚数が上限なら変化せず「再生」は消える。"},
+    "en": {"name":"Recycle","effect":"Turn a released item of rank C or lower back into a card. If the limit is full, the item stays as it is and Recycle is lost."}
+  },
+  {
+    "number": "1038",
+    "rank": "G",
+    "limit": "350",
+    "tags": ["long","regular"],
+    "zh": {"name":"名单","effect":"指定一种道具卡，查出持有它的玩家人数和现有卡片总数。"},
+    "ja": {"name":"名簿","effect":"アイテムを一種選び、そのカードを持つ人数と現存する合計枚数を調べる。"},
+    "en": {"name":"List","effect":"Find how many players own a chosen item card and how many copies they hold in total."}
+  },
+  {
+    "number": "1039",
+    "rank": "F",
+    "limit": "130",
+    "tags": ["short","regular"],
+    "zh": {"name":"同行","effect":"让施法者和半径20米内的所有玩家一起飞往曾去过的城镇，或飞到游戏中见过的玩家身边。"},
+    "ja": {"name":"同行","effect":"術者と半径20メートル以内の全員が、訪問済みの街か、ゲーム内で会ったことのあるプレイヤーのもとへ飛ぶ。"},
+    "en": {"name":"Accompany","effect":"Fly with everyone within 20 meters to a town you have visited or to a player you have met in the game."}
+  },
+  {
+    "number": "1040",
+    "rank": "F",
+    "limit": "200",
+    "tags": ["long","regular"],
+    "zh": {"name":"通信","effect":"通过卡册与游戏中见过的一名玩家通话，最长3分钟。只有发起方能提前结束通话。"},
+    "ja": {"name":"交信","effect":"ゲーム内で会った相手と本を通じて最長3分間話せる。途中で通話を切れるのは発信者だけ。"},
+    "en": {"name":"Contact","effect":"Use the binder to talk to a player you have met in the game for up to three minutes. Only the caller can end the conversation early."}
+  }
+]

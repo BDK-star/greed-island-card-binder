@@ -1,7 +1,7 @@
 "use client";
 
 import { FormEvent, KeyboardEvent, useEffect, useMemo, useRef, useState } from "react";
-import { cards, CARDS_PER_PAGE, firstGeneralPage, pageCount as PAGE_COUNT, lookup, searchCards } from "./catalog.mjs";
+import { cards, CARDS_PER_PAGE, firstSpellPage, firstGeneralPage, pageCount as PAGE_COUNT, lookup, searchCards, spellTags } from "./catalog.mjs";
 
 type Language = "zh" | "ja" | "en";
 type Card = (typeof cards)[number];
@@ -11,10 +11,11 @@ const copy = {
     title: "贪婪之岛",
     subtitle: "口袋卡册",
     specified: "指定卡片",
+    spells: "咒语卡片",
     general: "一般卡片",
     missing: "卡册未收录此编号",
     open: "点击开启卡册",
-    archive: "指定卡片 100 张 · 一般卡片 44 张",
+    archive: "指定卡片 100 张 · 咒语卡片 40 张 · 一般卡片 44 张",
     search: "搜索卡名或效果",
     jump: "输入编号",
     go: "跳转",
@@ -32,11 +33,12 @@ const copy = {
   ja: {
     title: "グリードアイランド",
     subtitle: "カードバインダー",
-    specified: "指定ポケット",
+    specified: "指定カード",
+    spells: "呪文カード",
     general: "一般カード",
     missing: "未収録の番号です",
     open: "タップしてバインダーを開く",
-    archive: "指定ポケット 100枚 · 一般カード 44枚",
+    archive: "指定カード 100枚 · 呪文カード 40枚 · 一般カード 44枚",
     search: "カード名・効果を検索",
     jump: "番号を入力",
     go: "移動",
@@ -55,10 +57,11 @@ const copy = {
     title: "Greed Island",
     subtitle: "Card Binder",
     specified: "Specified",
-    general: "Free Pocket",
+    spells: "Spells",
+    general: "Free Slots",
     missing: "Card number not in this binder",
     open: "Tap to open the binder",
-    archive: "100 specified cards · 44 free pocket cards",
+    archive: "100 specified cards · 40 spells · 44 free pocket cards",
     search: "Search card name or effect",
     jump: "Enter number",
     go: "Go",
@@ -86,21 +89,26 @@ function CardFace({ kind, language, card }: {
   language: Language;
   card: Card;
 }) {
-  const general = lookup(card.number) >= firstGeneralPage * CARDS_PER_PAGE;
+  const page = Math.floor(lookup(card.number) / CARDS_PER_PAGE);
+  const folder = page >= firstGeneralPage ? "general" : page >= firstSpellPage ? "spells" : language;
   const full = kind === "cards";
   const face = (
     <img
-      src={`./${kind}/${general ? "general" : language}/${card.number}.webp`}
+      src={`./${kind}/${folder}/${card.number}.webp`}
       alt={full ? `No.${card.number} ${card[language].name}` : ""}
       loading={full ? "eager" : "lazy"}
     />
   );
-  if (!general || language === "en") return face;
+  if (folder === language || language === "en") return face;
+  const tags = spellTags(card, language);
   return (
-    <span className="translated-face" lang={language}>
+    <span className={`translated-face ${folder}`} lang={language}>
       {face}
       <span className="face-title" aria-hidden="true">{card[language].name}</span>
-      <span className="face-effect" aria-hidden="true">{card[language].effect}</span>
+      <span className="face-effect" aria-hidden="true">
+        {card[language].effect}
+        {tags.length > 0 && <span className="spell-tags">{tags.join(" · ")}</span>}
+      </span>
     </span>
   );
 }
@@ -119,7 +127,11 @@ export default function Home() {
   const t = copy[language];
 
   const visiblePage = selectedIndex === null ? page : Math.floor(selectedIndex / CARDS_PER_PAGE);
-  const isGeneral = visiblePage >= firstGeneralPage;
+  const sections = [
+    { label: t.specified, start: 0 },
+    { label: t.spells, start: firstSpellPage },
+    { label: t.general, start: firstGeneralPage },
+  ];
   const pageCards = cards.slice(visiblePage * CARDS_PER_PAGE, (visiblePage + 1) * CARDS_PER_PAGE);
   const normalizedQuery = query.trim().toLocaleLowerCase();
   const searchResults = useMemo(() => searchCards(normalizedQuery), [normalizedQuery]);
@@ -322,10 +334,10 @@ export default function Home() {
         <div className="book-page" key={`${language}-${visiblePage}`}>
           <div className="page-heading">
             <div className="pocket-tabs">
-              {[t.specified, t.general].map((label, index) => (
-                <button key={label} aria-pressed={isGeneral === (index === 1)}
+              {sections.map(({ label, start }, index) => (
+                <button key={label} aria-pressed={visiblePage >= start && visiblePage < (sections[index + 1]?.start ?? PAGE_COUNT)}
                   onClick={() => {
-                    setPage(index ? firstGeneralPage : 0);
+                    setPage(start);
                     setQuery("");
                     setMissing(false);
                   }}>
@@ -439,6 +451,7 @@ export default function Home() {
               <div className="card-stats">
                 <span>{t.rank} <b>{selectedCard.rank}</b></span>
                 <span>{t.limit} <b>{selectedCard.limit}</b></span>
+                {spellTags(selectedCard, language).map((tag: string) => <span key={tag}>{tag}</span>)}
               </div>
               <p>{selectedCard[language].effect}</p>
             </div>

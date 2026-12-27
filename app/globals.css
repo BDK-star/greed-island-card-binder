@@ -241,9 +241,10 @@ button {
   position: absolute;
   bottom: max(14px, env(safe-area-inset-bottom));
   margin: 0;
-  color: rgba(255,255,255,0.44);
-  font-size: 11px;
-  letter-spacing: 0.12em;
+  color: rgba(255,255,255,0.72);
+  font-size: clamp(11px, 3.15vw, 14px);
+  text-align: center;
+  max-width: 96%;
 }
 
 .binder-app {
@@ -592,13 +593,14 @@ button {
 
 .pocket-tabs {
   display: flex;
-  gap: 4px;
-  font-size: clamp(12px, 3.7vw, 15px);
+  gap: 1px;
+  font-size: clamp(11px, 3.4vw, 15px);
   font-weight: 700;
 }
 
 .pocket-tabs button {
-  padding: 6px 7px;
+  padding: 8px clamp(2px, 1vw, 7px);
+  white-space: nowrap;
   border-bottom: 3px solid transparent;
   cursor: pointer;
 }
@@ -725,7 +727,7 @@ button {
   display: flex;
   min-width: 0;
   justify-content: center;
-  gap: 5px;
+  gap: clamp(2px, calc(5vw - 13px), 5px);
 }
 
 .page-dots button {
@@ -858,6 +860,27 @@ button {
   text-align: left;
 }
 
+.spells .face-title {
+  inset: 5.55% 30.45% 87.1%;
+}
+
+.spells .face-effect {
+  inset: 60.45% 7.25% 6.8%;
+  font-size: 4.15cqw;
+  line-height: 1.38;
+}
+
+.spell-tags {
+  position: absolute;
+  bottom: 1.6cqw;
+  right: 2cqw;
+  font-size: 3.6cqw;
+  font-weight: 650;
+  border: 0.3cqw solid currentColor;
+  border-radius: 1cqw;
+  padding: 0.4cqw 1.4cqw;
+}
+
 .modal-arrow {
   position: absolute;
   z-index: 2;
@@ -889,7 +912,8 @@ button {
 
 .card-stats {
   display: flex;
-  gap: 9px;
+  flex-wrap: wrap;
+  gap: 5px;
   margin-bottom: 7px;
 }
 
@@ -897,8 +921,8 @@ button {
   border-radius: 999px;
   padding: 4px 8px;
   background: rgba(42, 163, 111, 0.16);
-  color: rgba(255,255,255,0.58);
-  font-size: 9px;
+  color: rgba(255,255,255,0.85);
+  font-size: 12px;
 }
 
 .card-stats b {
@@ -909,7 +933,7 @@ button {
 .card-details p {
   margin: 0;
   color: rgba(255,255,255,0.76);
-  font-size: 11px;
+  font-size: 14px;
   line-height: 1.65;
 }
 
@@ -945,9 +969,18 @@ button {
   .slot-meta span { font-size: 11px; }
 }
 
+@media (max-width: 559px) {
+  .book-page { min-height: clamp(480px, 100svh - 215px, 600px); }
+  .card-grid { height: clamp(415px, 100svh - 280px, 535px); }
+}
+
+@media (max-width: 374px) {
+  .pocket-tabs { font-size: 11px; }
+  .pocket-tabs button { padding-inline: 2px; }
+  .page-heading strong { font-size: 11px; letter-spacing: 0; }
+}
+
 @media (max-height: 720px) and (max-width: 559px) {
-  .book-page { min-height: 520px; }
-  .card-grid { height: 455px; }
   .slot-pocket { width: 38px; }
   .card-slot { grid-template-columns: 40px 1fr; gap: 4px; padding: 3px 4px; }
   .slot-meta b { margin-bottom: 1px; font-size: 10px; }
