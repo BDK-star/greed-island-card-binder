@@ -42,8 +42,8 @@
                    "effect":  "一个叫做\"海神居所\"的洞穴的入口洞穴在每次访问时都会改变其路径使入侵者感到困惑"
                },
         "ja":  {
-                   "name":  "Plot of Beach",
-                   "effect":  "The entrance to the undersea cave called \"Corner of the Sea-Gods House\". This cave baffles intruders by changing its appearance at each visit."
+                   "name":  "一坪の海岸線",
+                   "effect":  "「海神の棲み家」と呼ばれる海底洞窟の入り口。この洞窟は入る度に姿を変え、侵入者を迷わせる。"
                },
         "en":  {
                    "name":  "Plot of Beach",
@@ -60,7 +60,7 @@
                },
         "ja":  {
                    "name":  "湧き水の壺",
-                   "effect":  "The vase continuously gives clean water. It can give 1440 litres clean water a day."
+                   "effect":  "常にきれいな水が湧き続ける壺。１日で1440リットルの水が湧き出る。"
                },
         "en":  {
                    "name":  "Pitcher of Eternal Water",
@@ -77,7 +77,7 @@
                },
         "ja":  {
                    "name":  "美肌温泉",
-                   "effect":  "A hot spring that solves the worries about beautiful skin. Take a bath 30 minutes a day to have skin as smooth like a baby."
+                   "effect":  "美肌に関する悩みを全て解決してくれる温泉。１日30分の入浴で赤ちゃんの様なスベスベの肌になる。"
                },
         "en":  {
                    "name":  "Skin Care Hot Springs",
@@ -94,7 +94,7 @@
                },
         "ja":  {
                    "name":  "神隠しの洞",
-                   "effect":  "When you come out of this hollow, you are in a place with no population. Somewhere in the country. It is possible to return through without needing to spend any money for some reason."
+                   "effect":  "この洞に入って出てくると、どこか人気のない場所に移動している。ただし国内限定。どこへ飛ばされても、何故か金を使うことなく洞へ帰って来ることが出来る。"
                },
         "en":  {
                    "name":  "Spirited Away Hollow",
@@ -111,7 +111,7 @@
                },
         "ja":  {
                    "name":  "酒生みの泉",
-                   "effect":  "Add water to the fountain, and it will turn into liquor in one week. The type of liquor is random, but will be taste exquisite."
+                   "effect":  "この泉の水を汲んで、１週間おいておくと酒に変わる。酒の種類はランダムだが、味は絶品。"
                },
         "en":  {
                    "name":  "Liquor Spring",
@@ -124,11 +124,11 @@
         "limit":  "10",
         "zh":  {
                    "name":  "怀胎石",
-                   "effect":  "携带这块石头（重7磅）一个月即使您是男性您也会\u0027不孕您可以通过女石或男石来选择宝宝的性别"
+                   "effect":  "携带这块石头（重7磅）一个月，即使您是男性，您也会怀孕。您可以通过女石或男石来选择宝宝的性别。"
                },
         "ja":  {
                    "name":  "身重の石",
-                   "effect":  "If held without releasing for one month, this 3KG stone will make the holder pregnant regardless of being male or female. There are two types of stones, for whether you want to see a male or female."
+                   "effect":  "重さ３kgのこの石を、１ヶ月間肌身離さず持っていると、達成の１週間後に男女問わず必ず身籠る。男石と女石の２種類あり、生みたい性別の石を持つ。"
                },
         "en":  {
                    "name":  "Pregnancy Stones",
@@ -145,7 +145,7 @@
                },
         "ja":  {
                    "name":  "不思議ヶ池",
-                   "effect":  "Another fish will appear the next day after releasing a pet fish into this pond. The pond can keep together fish from any type of water."
+                   "effect":  "この池に１匹魚を放すと次の日には１匹増えている。どんな水域に棲む魚でも生息・混泳が可能な池。"
                },
         "en":  {
                    "name":  "Mystery Pond",
@@ -162,7 +162,7 @@
                },
         "ja":  {
                    "name":  "豊作の樹",
-                   "effect":  "Every tree bears fruit. The fruit tree will be full again the next day when you harvest, no matter how. The type and number of fruit is random."
+                   "effect":  "ありとあらゆる果物が実る樹。どんなに収穫しても次の日には樹いっぱいに果物が成る。果物の種類と数はランダム。"
                },
         "en":  {
                    "name":  "Tree of Plenty",
@@ -179,7 +179,7 @@
                },
         "ja":  {
                    "name":  "黄金るるぶ",
-                   "effect":  "A magazine of travel information. It has posted a number, place and time to meet the opposite sex of preference of the owner."
+                   "effect":  "旅情報の雑誌。持ち主の好みの異性に出会える場所と時間を、数多く掲載している。"
                },
         "en":  {
                    "name":  "Golden Guidebook",
@@ -196,7 +196,7 @@
                },
         "ja":  {
                    "name":  "黄金天秤",
-                   "effect":  "\"Which one do you take?\" When the scales are faced with 2 choices, they will tip in favor of your future."
+                   "effect":  "「どっちをとるか？」という二者択一に迫られた時、あなたの将来にとって有効な方を選んでくれる天秤。"
                },
         "en":  {
                    "name":  "Golden Scales",
@@ -212,8 +212,8 @@
                    "effect":  "每天你都可以从中发现一些闪着金光的词。记住这些词，因为它们第二天会派上用场。"
                },
         "ja":  {
-                   "name":  "Golden Dictionary",
-                   "effect":  "The dictionary tells special words to the owner. Open the dictionary to find the meaning of the word. The words that appear gold, will always be useful the next day."
+                   "name":  "黄金辞典",
+                   "effect":  "持ち主にとって得になる言葉を教えてくれる辞典。辞典を開き、黄金色に輝いている言葉を見つけてその意味を覚えておくと、次の日必ず役に立つ。"
                },
         "en":  {
                    "name":  "Golden Dictionary",
@@ -230,7 +230,7 @@
                },
         "ja":  {
                    "name":  "幸運通帳",
-                   "effect":  "Without using good luck everyday, this passbook allows you to draw out money."
+                   "effect":  "日々のささやかな幸運を使わずに、この通帳にためておくと、その運を金額に換算して引き出すことが出来る。"
                },
         "en":  {
                    "name":  "Luck Bankbook",
@@ -243,11 +243,11 @@
         "limit":  "22",
         "zh":  {
                    "name":  "断缘剪刀",
-                   "effect":  "用这些剪刀剪下您不想看到的人的照片您就再也见不到他们了注童它会影响图片中的每个人（除了你自己）"
+                   "effect":  "用这些剪刀剪下您不想看到的人的照片，您就再也见不到他们了。注意，它会影响图片中的每个人（除了你自己）。"
                },
         "ja":  {
                    "name":  "縁切り鋏",
-                   "effect":  "If you cut out people you don\u0027t want to meet twice off pictures, It becomes unnescessary to meet them again. It effects everyone in the picture (except the user), so care must be taken."
+                   "effect":  "このハサミで会いたくない人の写真を切ると、その人と２度と会わずにすむようになる。その写真に映っている人全てに有効（本人を除く）なので、注意が必要。"
                },
         "en":  {
                    "name":  "Connection Severing Scissors",
@@ -263,8 +263,8 @@
                    "effect":  "这个精灵会满足你三个愿望但你需要提出1000个明显不同的愿望他会从中选择三个实现（本质上相差不多的愿望不能提出）"
                },
         "ja":  {
-                   "name":  "Fickle Genie",
-                   "effect":  "This majin will grant 3 wishes. However, citing 1000 different wishes you hope for, the genie will choose freely from them. (\"Give me 10 billion\" and changing its value, e.g. 10.1 bllion, is not possible.)."
+                   "name":  "きまぐれ魔人",
+                   "effect":  "３つの望みを叶えてくれる魔人。ただし、違う望みを1000コ挙げて、その中から魔人が勝手に選ぶ。（「100億くれ」、「101億くれ」など、金額を変えて望みを水増しするのは不可。）"
                },
         "en":  {
                    "name":  "Fickle Genie",
@@ -281,7 +281,7 @@
                },
         "ja":  {
                    "name":  "妖精王の忠告",
-                   "effect":  "Any knowledge you don\u0027t have enough of, he will give you good, exact advice to fix it. May appear occasionally and so can be annoying."
+                   "effect":  "あなたに足りないもの、直したほうがいいところなどを優しく論じて的確なアドバイスを与えてくれる。たまに呼んでもいないのに現れることがあるのが、少しうっとうしい。"
                },
         "en":  {
                    "name":  "Fairy King\u0027s Advice",
@@ -297,8 +297,8 @@
                    "effect":  "她可以治愈一个人的所有伤口和疾病使那个人完全恢复健康但她只会出现一次"
                },
         "ja":  {
-                   "name":  "Angel\u0027s Breath",
-                   "effect":  "She cures one person of all wounds and ills, restoring them to perfect health. She will only appear once."
+                   "name":  "大天使の息吹",
+                   "effect":  "瀕死の重傷、不治の病、なんでも一息で治してくれる天使。ただし姿を現してくれるのはたった１度だけ。"
                },
         "en":  {
                    "name":  "Angel\u0027s Breath",
@@ -315,7 +315,7 @@
                },
         "ja":  {
                    "name":  "小悪魔のウインク",
-                   "effect":  "A person who has received this wink can taste the sense of climax not of this world. Can appear any number of time but attention to addiction."
+                   "effect":  "このウインクを受けた者はこの世のものとは思えない程の絶頂感を味わうことができる。何度でも現れてウインクしてくれるが中毒に注意。"
                },
         "en":  {
                    "name":  "Imp\u0027s Wink",
@@ -332,7 +332,7 @@
                },
         "ja":  {
                    "name":  "遊魂枕",
-                   "effect":  "It is possible for astral projection whilst sleeping on this pillow. However, it becomes a real ghost If you do not return to the body within 24 hours."
+                   "effect":  "この枕で寝ると幽体離脱が出来る。ただし24時間以内に体に戻らないと本当の幽霊になってしまう。"
                },
         "en":  {
                    "name":  "Poltergeist Pillow",
@@ -345,11 +345,11 @@
         "limit":  "30",
         "zh":  {
                    "name":  "情绪钟",
-                   "effect":  "这个时钟可以设定您当前的心态把它转到中午你会保持完美的宁静因此您可以根据情况调整自己的情绪N01FORSALt"
+                   "effect":  "这个时钟可以设定您当前的心态。把它转到中午，你会保持完美的宁静。因此您可以根据情况调整自己的情绪。"
                },
         "ja":  {
                    "name":  "心度計",
-                   "effect":  "A clock that will measure your overall mental state. You return to the undisturbed state of mind when at 12 o\u0027clock. You can control your mind state by TPO."
+                   "effect":  "あなたの今の精神状態を測ってくれる時計。12時に合わせると平静な精神状態に戻る。TPOにあわせて自身の心をコントロールできる。"
                },
         "en":  {
                    "name":  "Mood Clock",
@@ -366,7 +366,7 @@
                },
         "ja":  {
                    "name":  "スケルトンメガネ",
-                   "effect":  "Glasses look through things. You can strengthen or weaken to the view. Can only not see through a bag of spell cards from the magic city."
+                   "effect":  "物が透けて見えるメガネ。メモリで強弱の加減が出来る。唯一魔法都市の呪文カードの袋だけは透かすことが出来ない。"
                },
         "en":  {
                    "name":  "X-Ray Goggles",
@@ -383,7 +383,7 @@
                },
         "ja":  {
                    "name":  "トラエモン",
-                   "effect":  "An endangered species. It has the trait of stuffing things in its belly pocket. Multiple Ultra-Valuable items could be found inside."
+                   "effect":  "絶滅寸前の猛獣。腹の袋にモノをつめ込む習性があり、超貴重なアイテムが複数入っているケースも少なくない。"
                },
         "en":  {
                    "name":  "Toraemon",
@@ -400,7 +400,7 @@
                },
         "ja":  {
                    "name":  "アドリブブック",
-                   "effect":  "A book where you can enjoy a different story every time. Watch out if you want to interrupt the reading because it will open a new story if you don\u0027t use the bookmark provided!."
+                   "effect":  "毎回違った物語を楽しめる本。読書を中断する場合、付属のしおりをはさんでおかないと全然違う話に変わってしまうので要注意。"
                },
         "en":  {
                    "name":  "Tome of a Thousand Tales",
@@ -417,7 +417,7 @@
                },
         "ja":  {
                    "name":  "もしもテレビ",
-                   "effect":  "If you write a sentence (if...) in the included remote, a broadcast of a documentary in the format 1–30 hours is the result. Can also be recorded."
+                   "effect":  "付属のリモコンに「もしも～なら」という文章を入力すると、その結果を１～30時間のドキュメンタリー形式の番組にして放映する。録画も可能。"
                },
         "en":  {
                    "name":  "Hypothetical T.V.",
@@ -433,8 +433,8 @@
                    "effect":  "一个二十面骰子有一面大凶和十九面大吉当你投出大吉时就会有很幸运的事发生但投出大凶将要承担之前所有大吉所累计相等的不幸"
                },
         "ja":  {
-                   "name":  "Risky Dice",
-                   "effect":  "An icosahedron dice. 1 surface is \u0027Very Bad Luck\u0027. 19 surfaces are \u0027Very Good Luck\u0027. Very good things happens when \"Daikichi\" pays. Everything \"Daikichi\" pays will add to great misfortune when \"Daikyō\" pays!."
+                   "name":  "リスキーダイス",
+                   "effect":  "20面体のサイコロ。１面が大凶で19面が大吉。大吉が出ればとてもいい事が起きる。ただし大凶が出るとそれまでに出た大吉分がチャラになるほどの不幸が起こる。"
                },
         "en":  {
                    "name":  "Risky Dice",
@@ -451,7 +451,7 @@
                },
         "ja":  {
                    "name":  "７人の働く小人",
-                   "effect":  "Only while the master is sleeping, the dwarves work instead. However, it does not respond to abilities more than the master."
+                   "effect":  "主人が寝ている間だけ、代わりに働いてくれる小人。ただし主人の能力を超えるほどの要求には応じない。"
                },
         "en":  {
                    "name":  "Night Shift Dwarves",
@@ -467,8 +467,8 @@
                    "effect":  "有了这些通行卷您可以去任何地方共1000张"
                },
         "ja":  {
-                   "name":  "Book of V.I.P Passes",
-                   "effect":  "It is possible to enter a place by passing over a ticket. 1000 pieces."
+                   "name":  "顔パス回数券",
+                   "effect":  "どんな場所でも、この券を渡せば入ることが出来る。1000枚入り。"
                },
         "en":  {
                    "name":  "Book of V.I.P Passes",
@@ -481,11 +481,11 @@
         "limit":  "27",
         "zh":  {
                    "name":  "反复无常控制器",
-                   "effect":  "一个遥控器可以操纵某人对他人的十种情绪强度等级为1一10（你无法控制人们对你的感觉）"
+                   "effect":  "一个遥控器可以操纵某人对他人的十种情绪，强度等级为1至10。你无法控制人们对你的感觉。"
                },
         "ja":  {
-                   "name":  "顔パス回数券",
-                   "effect":  "You can operate an intensity of 10 specific feelings of others towards other. (cannot be used to change feelings towards you)."
+                   "name":  "移り気リモコン",
+                   "effect":  "他人が他人へいだく10種の感情を10段階の強弱で操作できる。（他人が自分へ抱いている感情は操作できない）"
                },
         "en":  {
                    "name":  "Capricious Remote",
@@ -502,7 +502,7 @@
                },
         "ja":  {
                    "name":  "強制予約券",
-                   "effect":  "Come to hand whenever you write a product of any brand name on this ticket. It is not affected by the commercial availability. You have to pay the price of course! 1000 pieces."
+                   "effect":  "どんな商品でもこの券に商品名を書くと必ず手に入る。ただし市販されているものでないと効果はない。もちろん代金は支払わなければならない。1000枚入り。"
                },
         "en":  {
                    "name":  "Pre-Order Vouchers",
@@ -515,11 +515,11 @@
         "limit":  "21",
         "zh":  {
                    "name":  "拜托坐垫",
-                   "effect":  "把一个人放在这个垫子上他会为你做一件事只要是他力所能及的事情NO亻FOR5"
+                   "effect":  "把一个人放在这个垫子上，他会为你做一件事，只要是他力所能及的事情。"
                },
         "ja":  {
                    "name":  "コネクッション",
-                   "effect":  "If you ask someone to sit on this cushion, they will listen to your plead only once. Cannot do anything that is beyond the capabilities of the person sitting."
+                   "effect":  "このクッションに誰かを座らせれば、その人は１回だけあなたのお願いを聞いてくれる。座った人の能力を超えてのお願いは無理。"
                },
         "en":  {
                    "name":  "Favor Cushion",
@@ -536,7 +536,7 @@
                },
         "ja":  {
                    "name":  "死者への往復葉書",
-                   "effect":  "If you leave a message and send a postcard to a dead person, a reply is written on the card the next day. 1000 pieces."
+                   "effect":  "亡くなった人の名前を書いて往信葉書に手紙をしたためておくと、次の日には返信葉書に返事が書かれている。1000枚セット。"
                },
         "en":  {
                    "name":  "Double Postcard to the Dead",
@@ -549,11 +549,11 @@
         "limit":  "30",
         "zh":  {
                    "name":  "黄莺糖",
-                   "effect":  "吃下这种糖果可以让你发出任何尸音效果会一直持续到您下一次摄取某些东西为止每包50颗糖果一套10包"
+                   "effect":  "吃下这种糖果可以让你发出任何声音，效果会一直持续到您下一次摄取某些东西为止。每包50颗糖果，一套10包。"
                },
         "ja":  {
                    "name":  "ウグイスキャンディ",
-                   "effect":  "It is possible to eat the candy and, until consuming anything, freely speak in any voice. 50 Tablets 1 bag, 10 bags set."
+                   "effect":  "この飴をなめると、次に何かを飲食するまでの間、どんな声でも自在に出すことが出来るようになる。１袋50粒入り、10袋セット。"
                },
         "en":  {
                    "name":  "Parrot Candy",
@@ -566,11 +566,11 @@
         "limit":  "13",
         "zh":  {
                    "name":  "荷尔蒙曲奇",
-                   "effect":  "吃了这种糖后你的性别会在24小时内暂时改变一套10盒盒20个饼干每"
+                   "effect":  "吃了这种饼干后，你的性别会在24小时内暂时改变。一套10盒，每盒20个饼干。"
                },
         "ja":  {
                    "name":  "ホルモンクッキー",
-                   "effect":  "Eat this cookie to change sex, restricted to 24-hours. 20 per box. 10 box set."
+                   "effect":  "このクッキーを食べると24時間の制限付きで性別が変わる。１箱20枚入り。10箱セット。"
                },
         "en":  {
                    "name":  "Hormone Cookies",
@@ -600,7 +600,7 @@
         "limit":  "6",
         "zh":  {
                    "name":  "变色龙猫",
-                   "effect":  "濒危物种一旦被驯服它可以变成任何动物然而它的质量保持不变因此它会是一头小象或一只大巳釓"
+                   "effect":  "濒危物种，一旦被驯服，它可以变成任何动物。然而它的质量保持不变，因此它会是一头小象或一只大仓鼠。"
                },
         "ja":  {
                    "name":  "カメレオンキャット",
@@ -753,7 +753,7 @@
         "limit":  "30",
         "zh":  {
                    "name":  "初出茅庐的演员",
-                   "effect":  "把这颗神奇的蛋放在手里每天三个小时持续一到十年孵化出来的时候你就是一流的演员孵化过程中你的欲望越强它孵化得越"
+                   "effect":  "把这颗神奇的蛋放在手里每天三个小时，持续一到十年。孵化出来的时候你就是一流的演员。孵化过程中你的欲望越强，它孵化得越快。"
                },
         "ja":  {
                    "name":  "大俳優の卵",
@@ -770,7 +770,7 @@
         "limit":  "30",
         "zh":  {
                    "name":  "初出茅庐的CEO",
-                   "effect":  "把这颗神奇的蛋放在手里每天三个小时持续一到十年孵化出来的时候你就是一流的CEO孵化过程中你的欲望越强它孵化得越"
+                   "effect":  "把这颗神奇的蛋放在手里每天三个小时，持续一到十年。孵化出来的时候你就是一流的CEO。孵化过程中你的欲望越强，它孵化得越快。"
                },
         "ja":  {
                    "name":  "大社長の卵",
@@ -790,7 +790,7 @@
                    "effect":  "从身上流出金粉的少女。每日沐浴可获得500克黄金。非常害羞，她很少离开家。"
                },
         "ja":  {
-                   "name":  "Gold Dust Girl",
+                   "name":  "金粉少女",
                    "effect":  "全身から金粉をふき出す少女。１日１回の入浴で約５００ｇの金が取れる。非常に内気でずっと家から出ない。"
                },
         "en":  {
@@ -804,7 +804,7 @@
         "limit":  "11",
         "zh":  {
                    "name":  "睡眠少女",
-                   "effect":  "一个代替你入睡的女孩当她为你睡觉时你可以24小时不睡觉地活动0P0亻9841《V，№5·M"
+                   "effect":  "一个代替你入睡的女孩。当她为你睡觉时，你可以24小时不睡觉地活动。"
                },
         "ja":  {
                    "name":  "睡眠少女",
@@ -824,7 +824,7 @@
                    "effect":  "一个为你散发最舒服香气的女孩当她在你身边时你将没有压力"
                },
         "ja":  {
-                   "name":  "Aromatherapy Girl",
+                   "name":  "発香少女",
                    "effect":  "あなたにとって最も心地よい香りを出す少女。そばにいるだけで、ストレスが解消され元気になる。"
                },
         "en":  {
@@ -858,7 +858,7 @@
                    "effect":  "一只小到可以放在你手中的恐龙这种生物每新一代都会产生一种不同种类的小型恐龙"
                },
         "ja":  {
-                   "name":  "Miniature Dino",
+                   "name":  "手乗りザウルス",
                    "effect":  "その名の通り、手に乗るほどの大きさの恐竜。非常に進化が早く、環境に合わせて世代ごとに姿を変えていく。"
                },
         "en":  {
@@ -909,8 +909,8 @@
                    "effect":  "它使用特殊的信息素来引诱其他昆虫建立一个巨大的群体。它每天晚上去散步，会离开殖民地一次。"
                },
         "ja":  {
-                   "name":  "King White Stag Beetle",
-                   "effect":  "A legendary insect. It uses special pheromones to lure other insects to build a huge colony. It leaves the colony once a day for an evening stroll."
+                   "name":  "キングホワイトオオクワガタ",
+                   "effect":  "伝説の昆虫。特殊なフェロモンで他の昆虫を誘惑し、働かせ、一大コロニーを作り上げる。コロニーの外へ出るのは夕方の散歩の時だけ。"
                },
         "en":  {
                    "name":  "King White Stag Beetle",
@@ -974,7 +974,7 @@
         "limit":  "11",
         "zh":  {
                    "name":  "独自的秘密基地",
-                   "effect":  "代理人将在您选择的地方为您建造一个秘密房间但是您不得将此事告诉任何人或带任何人前閥OTOR，A"
+                   "effect":  "代理人将在您选择的地方为您建造一个秘密房间。但是您不得将此事告诉任何人或带任何人前往。"
                },
         "ja":  {
                    "name":  "隠れ家不動産",
@@ -1062,8 +1062,8 @@
                    "effect":  "当你在那里时俱乐部里的每个人都会听从你的吩咐然而在俱乐部的一小时等于在外面的一天"
                },
         "ja":  {
-                   "name":  "Club \"You Rule\"",
-                   "effect":  "この店の中にいる間は、店内の誰もがあなたの指令を聞いてくれる。 ただしこの店での１時間は店外の１日を意味する。"
+                   "name":  "クラブ王様",
+                   "effect":  "この店の中にいる間は、店内の誰もがあなたの指令を聞いてくれる。ただしこの店での１時間は店外の１日を意味する。"
                },
         "en":  {
                    "name":  "Club \"You Rule\"",
@@ -1076,7 +1076,7 @@
         "limit":  "30",
         "zh":  {
                    "name":  "虚拟餐厅",
-                   "effect":  "你可以点任何你想要的食物感到饱但这只是一种幻觉在离开时获得多种维生素你会"
+                   "effect":  "你可以点任何你想要的食物，感到饱，但这只是一种幻觉。在离开时你会获得多种维生素。"
                },
         "ja":  {
                    "name":  "バーチャルレストラン",
@@ -1093,7 +1093,7 @@
         "limit":  "30",
         "zh":  {
                    "name":  "女巫的爱情药",
-                   "effect":  "亲吻一颗药丸并让你想要的人喝下它他或她就会爱上你粒药持续一周药丸一瓶含有500粒"
+                   "effect":  "亲吻一颗药丸并让你想要的人喝下它，他或她就会爱上你。每粒药持续一周，一瓶含有500粒药丸。"
                },
         "ja":  {
                    "name":  "魔女の媚薬",
@@ -1110,7 +1110,7 @@
         "limit":  "10",
         "zh":  {
                    "name":  "返老还童药",
-                   "effect":  "每颗药丸都会让您的身体年轻岁您将保留所有知识和记忆当心因为如果您服用超过年齿令的药物您将会死亡100粒药丸一瓶含有"
+                   "effect":  "每颗药丸都会让您的身体年轻一岁。您将保留所有知识和记忆。当心，如果您服用超过年龄的药量，您将会死亡。一瓶含有100粒药丸。"
                },
         "ja":  {
                    "name":  "魔女の若返り薬",
@@ -1161,7 +1161,7 @@
         "limit":  "20",
         "zh":  {
                    "name":  "长老的壮阳药",
-                   "effect":  "你身体的某个部分会变得非常活泼耐力和频率都得到增强500粒药丸一瓶含有"
+                   "effect":  "你身体的某个部分会变得非常活泼，耐力和频率都得到增强。一瓶含有500粒药丸。"
                },
         "ja":  {
                    "name":  "長老の精力増強薬",
@@ -1178,7 +1178,7 @@
         "limit":  "30",
         "zh":  {
                    "name":  "长老的生发剂",
-                   "effect":  "无论在哪里涂抹都会长出浓密的头发记得使用手套否则手指和一瓶200毫升手掌上会长出毛发（足以覆盖十个头）"
+                   "effect":  "无论在哪里涂抹都会长出浓密的头发。记得使用手套，否则手指和手掌上会长出毛发。一瓶200毫升，足以覆盖十个头。"
                },
         "ja":  {
                    "name":  "長老の毛生え薬",
@@ -1232,7 +1232,7 @@
                    "effect":  "扫描一张你想要的脸的照片，你就会得到一模一样的脸。每次手术都有5%的失败几率，以及1%的机器本身损坏的几率。"
                },
         "ja":  {
-                   "name":  "Mad Scientist\u0027s Plastic Surgery",
+                   "name":  "マッド博士の整形マシーン",
                    "effect":  "なりたい顔の写真をインプットすればその通りに整形してくれる。何度でも手術可能だが、５％の確率で手術が失敗し、１％の確率でマシーンそのものが壊れる。"
                },
         "en":  {
@@ -1283,8 +1283,8 @@
                    "effect":  "亚历山大宝石它的主人将获得千载难逢的体验尽管你无法选择它们是好是坏"
                },
         "ja":  {
-                   "name":  "Wild Luck Alexandrite",
-                   "effect":  "所有している者は他の者が決して味わえない貴重な体験をすることが出来る。 幸運か不運かは選ぶことが出来ないが・・・。"
+                   "name":  "奇運アレキサンドライト",
+                   "effect":  "所有している者は他の者が決して味わえない貴重な体験をすることが出来る。幸運か不運かは選ぶことが出来ないが・・・。"
                },
         "en":  {
                    "name":  "Wild Luck Alexandrite",
@@ -1314,7 +1314,7 @@
         "limit":  "10",
         "zh":  {
                    "name":  "美人祖母绿",
-                   "effect":  "提供美容服务的专家将蜂拥而至它的主人主人将散发出不为人知的美丽"
+                   "effect":  "提供美容服务的专家将蜂拥而至它的主人身边。主人将散发出不为人知的美丽。"
                },
         "ja":  {
                    "name":  "美を呼ぶエメラルド",
@@ -1331,7 +1331,7 @@
         "limit":  "30",
         "zh":  {
                    "name":  "孤独的蓝宝石",
-                   "effect":  "这颗蓝宝石的拥有者将获得巨额但作为交换他将独自度过一生被朋友家人和重要的人抛弃"
+                   "effect":  "这颗蓝宝石的拥有者将获得巨额财富，但作为交换，他将独自度过一生，被朋友、家人和重要的人抛弃。"
                },
         "ja":  {
                    "name":  "孤独なサファイヤ",
@@ -1348,7 +1348,7 @@
         "limit":  "20",
         "zh":  {
                    "name":  "彩虹钻石",
-                   "effect":  "一颗闪耀着彩虹般色彩的钻石用这颗钻石求婚她一定会说"
+                   "effect":  "一颗闪耀着彩虹般色彩的钻石。用这颗钻石求婚，她一定会说“是”。"
                },
         "ja":  {
                    "name":  "レインボーダイヤ",
@@ -1382,11 +1382,11 @@
         "limit":  "5",
         "zh":  {
                    "name":  "蓝色星球",
-                   "effect":  "独特的蓝色宝石它的成分不符合任何已知的矿物因此它被赋予这个名字意思是\"来自太的礼物\""
+                   "effect":  "独特的蓝色宝石。它的成分不符合任何已知的矿物，因此它被赋予这个名字，意思是“来自太空的礼物”。"
                },
         "ja":  {
-                   "name":  "Blue Planet",
-                   "effect":  "唯一無二の青で輝く宝石。成分構成上、どの鉱物にも属さないので、 宇宙からの贈り物という意味を込めてこの名がついた。"
+                   "name":  "ブループラネット",
+                   "effect":  "唯一無二の青で輝く宝石。成分構成上、どの鉱物にも属さないので、宇宙からの贈り物という意味を込めてこの名がついた。"
                },
         "en":  {
                    "name":  "Blue Planet",
@@ -1402,8 +1402,8 @@
                    "effect":  "把这根法杖举在空中同时喊出你要惩罚的人的名字灾难就会降临到你目标或你自己的恶行更多的人身上"
                },
         "ja":  {
-                   "name":  "Staff of Judgment",
-                   "effect":  "When holding this staff to the heavens and chanting the name of a person you want to punish, strong evil will befall the person who has the most bad karma."
+                   "name":  "天罰の杖",
+                   "effect":  "罰を与えたい人の名前を唱えながらこのつえを天にかざすと、貴方か相手か、今までより多く悪業を成した方に強い災いがふりかかる。"
                },
         "en":  {
                    "name":  "Staff of Judgment",
@@ -1416,10 +1416,10 @@
         "limit":  "22",
         "zh":  {
                    "name":  "真实之剑",
-                   "effect":  "把虚假一刀两断的剑在审判中这是罪犯最可怕的噩梦刀砍真物时会碎裂但在刀鞘中存放一天后会再生、OTFOR5E"
+                   "effect":  "把虚假一刀两断的剑。在审判中，这是罪犯最可怕的噩梦。刀砍真物时会碎裂，但在刀鞘中存放一天后会再生。"
                },
         "ja":  {
-                   "name":  "Sword of Truth",
+                   "name":  "真実の剣",
                    "effect":  "偽りのものを一刀両断にする剣。裁判ににも使われ、犯罪者をふるえあがらせた。真実を切ると刃がくだけちるが、鞘におさめておくと１日で再生する。"
                },
         "en":  {
@@ -1436,7 +1436,7 @@
                    "effect":  "穿着它的玩家会击退施加在他身上的诅咒并能够解除他接触到的牌上的诅咒"
                },
         "ja":  {
-                   "name":  "Paladin\u0027s Necklace",
+                   "name":  "聖騎士の首飾り",
                    "effect":  "これを身につけたプレイヤーは呪いをはね返すことができる上、触れたカードの呪いも解くことができる。"
                },
         "en":  {
@@ -1484,10 +1484,10 @@
         "limit":  "15",
         "zh":  {
                    "name":  "信仰之盾",
-                   "effect":  "法术\"降附\"\"返回\"和\"冲突\"将在装备此盾牌的玩家20M半径范围内失效N01FOR"
+                   "effect":  "法术“降附”“返回”“漂移”和“冲突”将在装备此盾牌的玩家20米半径范围内失效。"
                },
         "ja":  {
-                   "name":  "Shield of Faith",
+                   "name":  "信念の楯",
                    "effect":  "これを装備したプレイヤーの半径２０ｍは「左遷」「初心」「漂流」「衝突」のスペルが無効になる。"
                },
         "en":  {
@@ -1501,10 +1501,10 @@
         "limit":  "15",
         "zh":  {
                    "name":  "永恒之锤",
-                   "effect":  "任何被这把锤子击中的人都会又到一种随机攻击法术的影响并且无法用防御法术来保护自己亻日曰宀、一疋匕不适用于使用\"牢固或圣骑士项链的人"
+                   "effect":  "任何被这把锤子击中的人都会受到一种随机攻击法术的影响，并且无法用防御法术来保护自己。但是，它不适用于使用“牢固”或圣骑士项链的人。"
                },
         "ja":  {
-                   "name":  "Eternal Hammer",
+                   "name":  "不死の大金槌",
                    "effect":  "この金槌で殴られた者は、ランダムで攻撃呪文のいずれかの効果をうける。これを防御呪文で防ぐことはできない。ただし「堅牢」「聖騎士の首飾り」の使用者には無効。"
                },
         "en":  {
@@ -1535,7 +1535,7 @@
         "limit":  "20",
         "zh":  {
                    "name":  "记忆头盔",
-                   "effect":  "丿戴上这款头盔您将永远不会忘记您看到或听到的事情不幸的是它又大又重"
+                   "effect":  "戴上这款头盔，您将永远不会忘记您看到或听到的事情。不幸的是它又大又重。"
                },
         "ja":  {
                    "name":  "記憶の兜",
@@ -1606,7 +1606,7 @@
                    "effect":  "使用此武器成功攻击会对目标施放\"强夺\"\"偷窃\"或\u0027盗取\"对使用\"坚牢\"或\"圣骑士的项链\"的人无效"
                },
         "ja":  {
-                   "name":  "Bandit\u0027s Blade",
+                   "name":  "盗賊の剣",
                    "effect":  "この剣で攻撃が成功すると、攻撃した相手にランダムで「強奪」「掏摸」「窃盗」のいずれかの効果を与えることができる。ただし「堅牢」「聖騎士の首飾り」の使用者には無効。"
                },
         "en":  {
@@ -1620,7 +1620,7 @@
         "limit":  "20",
         "zh":  {
                    "name":  "隐秘斗篷",
-                   "effect":  "穿着这件斗篷时\"暗墓\u0027的效果您将获得"
+                   "effect":  "穿着这件斗篷时，您将获得“暗幕”的效果。"
                },
         "ja":  {
                    "name":  "秘密のマント",
@@ -1640,7 +1640,7 @@
                    "effect":  "喂它一张C级或C级以上的卡片它就会吐出一张\"千里眼\""
                },
         "ja":  {
-                   "name":  "Clairvoyant Snake",
+                   "name":  "千里眼の蛇",
                    "effect":  "ランクＣ以上のカードを１枚食べさせると、代わりに「念視」のカードを吐き出す蛇。"
                },
         "en":  {
@@ -1671,7 +1671,7 @@
         "limit":  "8",
         "zh":  {
                    "name":  "银犬",
-                   "effect":  "濒临灭绝的银毛物种每天将5g黄全混入食物中会排泄出lkg固体白银粪便"
+                   "effect":  "濒临灭绝的银毛物种。每天将5克黄金混入食物中，会排泄出1公斤固体白银粪便。"
                },
         "ja":  {
                    "name":  "シルバードッグ",

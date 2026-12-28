@@ -1,5 +1,37 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "Binder SC";
+  src: url("./fonts/zh.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Binder JP";
+  src: url("./fonts/ja.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Binder Latin";
+  src: url("./fonts/en.woff2") format("woff2");
+  font-display: swap;
+}
+
+.effect-text {
+  font-family: "Binder SC", "Noto Sans SC", "PingFang SC", sans-serif;
+  font-weight: 400;
+  letter-spacing: normal;
+  text-align: left;
+  overflow-wrap: anywhere;
+  white-space: normal;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+.effect-text:lang(ja) { font-family: "Binder JP", "Noto Sans JP", "Yu Gothic", sans-serif; }
+.effect-text:lang(en) { font-family: "Binder Latin", "Noto Sans", system-ui, sans-serif; }
+
 :root {
   --ink: #17152b;
   --navy: #191536;
@@ -473,7 +505,7 @@ button {
   object-fit: cover;
 }
 
-.search-results span,
+.search-results button > span,
 .search-results b,
 .search-results strong,
 .search-results small {
@@ -498,9 +530,9 @@ button {
 .search-results small {
   display: -webkit-box;
   overflow: hidden;
-  color: rgba(255,255,255,0.48);
-  font-size: 9px;
-  line-height: 1.35;
+  color: rgba(255,255,255,0.78);
+  font-size: 12px;
+  line-height: 1.5;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
 }
@@ -806,7 +838,6 @@ button {
   place-items: center;
 }
 
-.card-image-stage > img,
 .card-image-stage > .translated-face {
   display: block;
   width: auto;
@@ -852,33 +883,62 @@ button {
 
 .face-effect {
   position: absolute;
-  inset: 60.7% 7.4% 6.7%;
+  inset: 60.4% 7.26% 6.59% 7.01%;
+  overflow: hidden;
   background: #e9eef2;
-  padding: 2cqw 2.5cqw;
-  font-size: 4.6cqw;
-  line-height: 1.55;
-  text-align: left;
+}
+
+.effect-layout {
+  position: absolute;
+  inset: 2cqw 2.5cqw;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: 0.6cqw;
+}
+
+.effect-box {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.effect-box .effect-text {
+  display: block;
+  font-size: 4.4cqw;
+  line-height: 1.5;
 }
 
 .spells .face-title {
   inset: 5.55% 30.45% 87.1%;
 }
 
-.spells .face-effect {
-  inset: 60.45% 7.25% 6.8%;
-  font-size: 4.15cqw;
-  line-height: 1.38;
-}
-
 .spell-tags {
-  position: absolute;
-  bottom: 1.6cqw;
-  right: 2cqw;
-  font-size: 3.6cqw;
+  justify-self: end;
+  max-width: 100%;
+  font-size: 3.45cqw;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
   font-weight: 650;
   border: 0.3cqw solid currentColor;
   border-radius: 1cqw;
   padding: 0.4cqw 1.4cqw;
+}
+
+.spell-tags:lang(en) { font-size: 2.95cqw; }
+
+.thumbs .spell-tags {
+  border: 0;
+  padding: 0;
+}
+
+.thumbs .face-title {
+  overflow: hidden;
+}
+
+.translated-face.thumbs img {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
 }
 
 .modal-arrow {

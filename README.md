@@ -51,6 +51,10 @@ https://<username>.github.io/<repository>/
 
 ## 数据与图片
 
+- 三语卡面正文使用网页文字。中日文指定卡的描述框按原扫描图记录在 `app/scan-insets.json`，更换扫描图后执行 `node scripts/measure-boxes.mjs`。其余卡图共用英文模板的描述框。正文基准为卡宽 4.4%，行高 1.5，内容放不下时才缩字。
+- 字体为 [Source Han Sans CN/JP](https://github.com/adobe-fonts/source-han-sans) Regular 与 [Noto Sans](https://github.com/google/fonts/tree/main/ofl/notosans) 的子集。更新文字后，可将两个 OTF、可变 TTF 与两份许可分别放入 `.cache/`，命名为 `sc.otf`、`jp.otf`、`latin.ttf`、`han-license.txt`、`latin-license.txt`，安装 fonttools 和 brotli 后运行 `python scripts/subset_fonts.py`。
+- 本地构建后执行 `node tests/fit-preview.mjs` 并通过静态服务器打开 `out/fit-check.html`。检查完成应显示 2760 项、0 失败。此检查页仅供本地验证，Pages 工作流不会生成。
+
 - 指定卡片使用 300 张移动端高清 WebP 和 300 张缩略图。
 - 咒语卡与一般卡取自[英文爱好者卡包](https://www.reddit.com/r/HunterXHunter/comments/g3sjrj/greed_island_cards_hd_full_set_us_fr/)。咒语卡数据见 `app/spell-cards.json`，中日文为项目译文，参照日文资料 [1001–1020](https://hunter.noihjp.com/Greed-Island_Card/1001-1020.php) 和 [1021–1040](https://hunter.noihjp.com/Greed-Island_Card/1021-1040.php)。等级、限量和标签依卡面整理。用下述环境执行 `node scripts/prepare-general.mjs --spells` 可重新转换 40 张咒语卡。
 - 参考[卡片分类](https://greed-island.questmora.com/cards/)及[日文资料](https://hunter.noihjp.com/Greed-Island_Card/Others.php?mode=SP)，110 号归入一般卡。守门人按卡面标为 10388，兼容文件名 10338。

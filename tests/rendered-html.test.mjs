@@ -19,6 +19,20 @@ test("contains a complete multilingual card index", async () => {
   }
 });
 
+test("covers all scan panels and avoids English fallbacks on Japanese cards", async () => {
+  const panels = JSON.parse(await readFile(new URL("app/scan-insets.json", root), "utf8"));
+  for (const card of cards.slice(0, 100)) {
+    for (const lang of ["zh", "ja"]) {
+      const edges = panels[lang][card.number].split(" ").map(parseFloat);
+      assert.equal(edges.length, 4);
+      assert.ok(edges[0] >= 57 && edges[0] <= 61);
+      assert.ok(edges.slice(1).every(edge => edge >= 6 && edge <= 13));
+    }
+    assert.notEqual(card.ja.effect, card.en.effect);
+    assert.doesNotMatch(card.zh.effect, /FOR|亻|閥OT/);
+  }
+});
+
 test("keeps reviewed Chinese OCR corrections", async () => {
   const data = JSON.parse(await readFile(new URL("app/card-data.json", root), "utf8"));
   const expectedNames = {

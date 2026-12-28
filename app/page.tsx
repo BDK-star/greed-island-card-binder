@@ -2,6 +2,7 @@
 
 import { FormEvent, KeyboardEvent, useEffect, useMemo, useRef, useState } from "react";
 import { cards, CARDS_PER_PAGE, firstSpellPage, firstGeneralPage, pageCount as PAGE_COUNT, lookup, searchCards, spellTags } from "./catalog.mjs";
+import { CardFace } from "./CardFace";
 
 type Language = "zh" | "ja" | "en";
 type Card = (typeof cards)[number];
@@ -83,35 +84,6 @@ const languageLabels: Record<Language, string> = {
   ja: "日本語",
   en: "EN",
 };
-
-function CardFace({ kind, language, card }: {
-  kind: "cards" | "thumbs";
-  language: Language;
-  card: Card;
-}) {
-  const page = Math.floor(lookup(card.number) / CARDS_PER_PAGE);
-  const folder = page >= firstGeneralPage ? "general" : page >= firstSpellPage ? "spells" : language;
-  const full = kind === "cards";
-  const face = (
-    <img
-      src={`./${kind}/${folder}/${card.number}.webp`}
-      alt={full ? `No.${card.number} ${card[language].name}` : ""}
-      loading={full ? "eager" : "lazy"}
-    />
-  );
-  if (folder === language || language === "en") return face;
-  const tags = spellTags(card, language);
-  return (
-    <span className={`translated-face ${folder}`} lang={language}>
-      {face}
-      <span className="face-title" aria-hidden="true">{card[language].name}</span>
-      <span className="face-effect" aria-hidden="true">
-        {card[language].effect}
-        {tags.length > 0 && <span className="spell-tags">{tags.join(" · ")}</span>}
-      </span>
-    </span>
-  );
-}
 
 export default function Home() {
   const [isOpen, setIsOpen] = useState(false);
@@ -248,7 +220,7 @@ export default function Home() {
   }
 
   return (
-    <main className="binder-app">
+    <main className="binder-app" lang={language}>
       <header className="app-header">
         <button className="icon-button cover-button" onClick={() => setIsOpen(false)} aria-label={t.cover}>
           <span aria-hidden="true">×</span>
@@ -294,7 +266,7 @@ export default function Home() {
                     <span>
                       <b>No.{card.number}</b>
                       <strong>{card[language].name}</strong>
-                      <small>{card[language].effect}</small>
+                      <small className="effect-text">{card[language].effect}</small>
                     </span>
                   </button>
                 ))
@@ -453,7 +425,7 @@ export default function Home() {
                 <span>{t.limit} <b>{selectedCard.limit}</b></span>
                 {spellTags(selectedCard, language).map((tag: string) => <span key={tag}>{tag}</span>)}
               </div>
-              <p>{selectedCard[language].effect}</p>
+              <p className="effect-text">{selectedCard[language].effect}</p>
             </div>
           </div>
         </div>

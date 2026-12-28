@@ -162,6 +162,14 @@ foreach ($property in $chineseOverrides.PSObject.Properties) {
     }
 }
 
+# Keep reviewed Japanese text when refreshing the Chinese OCR index.
+$reviewed = Get-Content -Raw -Encoding UTF8 -LiteralPath $outputPath | ConvertFrom-Json
+foreach ($entry in $reviewed) {
+    if ($entry.ja.effect -and $entry.ja.effect -ne $entry.en.effect) {
+        $japaneseByNumber[$entry.number] = $entry.ja
+    }
+}
+
 $cards = for ($i = 0; $i -lt 100; $i++) {
     $number = '{0:D3}' -f $i
     [ordered]@{
